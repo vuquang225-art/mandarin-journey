@@ -1,5 +1,7 @@
 # Mandarin Journey — Học tiếng Trung bằng hình ảnh
 
+**🌐 Dùng ngay:** <https://vuquang225-art.github.io/mandarin-journey/> — trên điện thoại bấm **📲 Cài app** để cài như ứng dụng.
+
 Ứng dụng web tĩnh dạy **tiếng Trung phổ thông (chữ giản thể)** cho **người Việt bắt đầu từ con số 0**: Pinyin, từ vựng có hình minh họa, phát âm, hội thoại, luyện nghe, luyện nói, trò chơi và ôn tập ngắt quãng.
 Không cần máy chủ riêng, không cần tài khoản, không có API trả phí. Tiến độ lưu trong LocalStorage của trình duyệt.
 
