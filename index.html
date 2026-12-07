@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mandarin Journey — Học tiếng Trung bằng hình ảnh</title>
+  <meta name="description" content="Học tiếng Trung từ con số 0 cho người Việt: Pinyin, từ vựng bằng hình ảnh, phát âm, hội thoại, trò chơi và ôn tập ngắt quãng.">
+  <meta name="theme-color" content="#e0533d">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Học Tiếng Trung">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/lessons.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <a class="brand" href="#/home">
+        <span class="brand-logo" aria-hidden="true">中</span>
+        <span class="brand-name">Mandarin Journey<small>Học tiếng Trung bằng hình ảnh</small></span>
+      </a>
+      <nav id="nav" class="stack" style="gap:2px"></nav>
+      <div class="sidebar-foot">
+        <a href="#/about">Giới thiệu &amp; giấy phép</a>
+      </div>
+    </aside>
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu">☰</button>
+        <div class="title" id="pageTitle">Mandarin Journey</div>
+        <button class="btn primary sm install-btn hidden" id="installBtn" title="Cài ứng dụng lên điện thoại / máy tính">📲 <span>Cài app</span></button>
+        <span class="now-playing" id="nowPlaying" title="Nguồn âm thanh đang phát">🔈 Chưa phát âm thanh</span>
+        <button class="toggle" id="togglePinyin" aria-pressed="true" title="Ẩn/hiện Pinyin">Pinyin</button>
+        <button class="toggle" id="toggleHanzi" aria-pressed="true" title="Ẩn/hiện chữ Hán">汉字</button>
+        <select class="select rate" id="rateSelect" aria-label="Tốc độ đọc">
+          <option value="0.6">0.6x</option>
+          <option value="0.8">0.8x</option>
+          <option value="1" selected>1.0x</option>
+          <option value="1.2">1.2x</option>
+        </select>
+        <select class="select voice" id="voiceSelect" aria-label="Giọng đọc máy (zh-CN)"></select>
+      </header>
+      <main class="content" id="view" tabindex="-1">
+        <div class="boot"><div><div class="spinner"></div>Đang tải dữ liệu bài học…</div></div>
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="Điều hướng nhanh"></nav>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script>
+    // ES modules and fetch() do not work from file:// — explain how to start a local server.
+    if (location.protocol === "file:") {
+      document.getElementById("view").innerHTML = '<div class="card" style="max-width:640px;margin:40px auto"><h2>⚠️ Cần chạy qua máy chủ cục bộ</h2>' +
+        '<p>Bạn đang mở tệp trực tiếp (file://), trình duyệt sẽ chặn dữ liệu bài học.</p><p><b>Windows:</b> bấm đúp tệp <b>start-server.bat</b> trong thư mục dự án.</p>' +
+        '<p><b>Hoặc</b> mở terminal tại thư mục dự án và chạy:</p><pre style="background:#f3f1ec;padding:12px;border-radius:10px">python -m http.server 8080</pre>' +
+        '<p>rồi mở <a href="http://localhost:8080">http://localhost:8080</a>.</p></div>';
+    }
+  </script>
+  <script src="assets/vendor/hanzi-writer.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

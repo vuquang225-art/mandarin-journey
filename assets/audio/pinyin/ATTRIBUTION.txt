@@ -1,0 +1,2 @@
+Pinyin syllable recordings from https://github.com/davinfifield/mp3-chinese-pinyin-sound
+License: Unlicense (public domain).

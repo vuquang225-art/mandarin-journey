@@ -1,0 +1,498 @@
+{
+ "levels": [
+  {
+   "id": 0, "title": "Cấp 0 — Nhập môn", "icon": "🌱", "color": "#7c9cff",
+   "desc": "Làm quen với tiếng Trung, chữ Hán giản thể, Pinyin và cách dùng ứng dụng.",
+   "lessons": [
+    {
+     "id": "l0-1", "title": "Tiếng Trung phổ thông là gì?", "icon": "🌏",
+     "summary": "普通话 — ngôn ngữ chung của hơn một tỷ người, và vì sao người Việt có lợi thế khi học.",
+     "goals": ["Biết 普通话 (Pǔtōnghuà) là gì", "Hiểu điểm giống và khác giữa tiếng Việt và tiếng Trung", "Nói được câu đầu tiên: 你好！"],
+     "blocks": [
+      {"h": "普通话 — Tiếng phổ thông", "p": "<b>普通话</b> (Pǔtōnghuà, “tiếng phổ thông”) là tiếng Trung chuẩn, lấy cách phát âm của Bắc Kinh làm chuẩn. Đây là ngôn ngữ chính thức ở Trung Quốc đại lục, là một trong các ngôn ngữ chính thức của Singapore, và ở Đài Loan được gọi là 国语 (Guóyǔ). Người ta còn gọi chung là “tiếng Quan Thoại” (Mandarin)."},
+      {"h": "Lợi thế của người Việt", "p": "Rất nhiều từ tiếng Việt là <b>từ Hán Việt</b>, có gốc từ tiếng Hán. Ví dụ: 学生 (xuésheng) — <i>học sinh</i>, 中国 (Zhōngguó) — <i>Trung Quốc</i>, 欢迎 (huānyíng) — <i>hoan nghênh</i>. Khi biết âm Hán Việt, bạn sẽ đoán nghĩa nhanh hơn nhiều người học khác."},
+      {"h": "Điểm giống", "p": "Cả hai đều là ngôn ngữ <b>có thanh điệu</b>, <b>không chia động từ</b> và có trật tự cơ bản <b>Chủ ngữ + Động từ + Tân ngữ</b>: 我喝茶 = Tôi uống trà."},
+      {"h": "Điểm khác cần nhớ", "p": "1) Thành phần bổ nghĩa đứng <b>trước</b> danh từ: 我的书 = <i>sách của tôi</i> (ngược thứ tự tiếng Việt).<br>2) Thời gian, nơi chốn thường đứng <b>trước</b> động từ: 我在医院工作 = <i>Tôi làm việc ở bệnh viện</i>.<br>3) Tiếng Trung có 4 thanh + 1 thanh nhẹ, khác với 6 thanh của tiếng Việt."}
+     ],
+     "vocab": ["nihao", "zhongwen", "zhongguo", "yuenan"],
+     "sentences": [
+      {"zh": "你好！", "py": "Nǐ hǎo!", "vi": "Xin chào!"},
+      {"zh": "我学习中文。", "py": "Wǒ xuéxí Zhōngwén.", "vi": "Tôi học tiếng Trung."},
+      {"zh": "中文不太难。", "py": "Zhōngwén bú tài nán.", "vi": "Tiếng Trung không khó lắm."}
+     ]
+    },
+    {
+     "id": "l0-2", "title": "Chữ Hán giản thể", "icon": "✒️",
+     "summary": "Chữ Hán là gì, giản thể khác phồn thể thế nào, và các quy tắc viết cơ bản.",
+     "goals": ["Phân biệt chữ giản thể và phồn thể", "Biết mỗi chữ Hán là một âm tiết", "Nắm 3 quy tắc thứ tự nét cơ bản"],
+     "blocks": [
+      {"h": "汉字 — Chữ Hán", "p": "<b>汉字</b> (Hànzì) là chữ viết của tiếng Trung. Mỗi chữ đọc thành <b>một âm tiết</b> và thường mang một ý nghĩa. Ví dụ 人 (rén) = người, 口 (kǒu) = miệng, 山 (shān) = núi."},
+      {"h": "Giản thể và phồn thể", "p": "Từ những năm 1950–1960, Trung Quốc đại lục giản hóa nhiều chữ cho dễ viết — gọi là <b>chữ giản thể</b> (简体字). Hồng Kông, Đài Loan vẫn dùng <b>chữ phồn thể</b> (繁體字). Ví dụ: 学 / 學 (học), 马 / 馬 (ngựa), 门 / 門 (cửa), 车 / 車 (xe). <b>Ứng dụng này dùng chữ giản thể.</b>"},
+      {"h": "Bộ thủ", "p": "Nhiều chữ được ghép từ các thành phần gọi là <b>bộ thủ</b>. Ví dụ bộ 氵 (nước) xuất hiện trong 河 (sông), 酒 (rượu); bộ 口 (miệng) xuất hiện trong 吃 (ăn), 喝 (uống), 吗 (trợ từ hỏi)."},
+      {"h": "Quy tắc thứ tự nét", "p": "1) Ngang trước, sổ sau: 十<br>2) Trên trước, dưới sau: 三<br>3) Trái trước, phải sau: 你<br>4) Ngoài trước, trong sau, đóng cửa sau cùng: 国<br>Hãy xem hoạt hình thứ tự nét ở mục <b>Chữ Hán</b>."}
+     ],
+     "vocab": ["hanzi", "ren", "kou", "da", "xiao"],
+     "sentences": [
+      {"zh": "这个汉字怎么写？", "py": "Zhège Hànzì zěnme xiě?", "vi": "Chữ Hán này viết thế nào?"}
+     ],
+     "links": [{"route": "#/chars", "label": "Mở mục Chữ Hán"}]
+    },
+    {
+     "id": "l0-3", "title": "Pinyin là gì?", "icon": "🔤",
+     "summary": "Hệ thống phiên âm Latinh giúp bạn đọc được tiếng Trung ngay từ ngày đầu.",
+     "goals": ["Biết cấu tạo một âm tiết: thanh mẫu + vận mẫu + thanh điệu", "Biết đặt dấu thanh đúng vị trí", "Hiểu vì sao không được đọc Pinyin như chữ Quốc ngữ"],
+     "blocks": [
+      {"h": "Hán ngữ Pinyin", "p": "<b>拼音</b> (pīnyīn) là hệ thống dùng chữ cái Latinh để ghi cách đọc chữ Hán, được Trung Quốc chính thức áp dụng từ năm 1958. Trong ứng dụng, Pinyin luôn hiện ngay dưới chữ Hán."},
+      {"h": "Cấu tạo âm tiết", "p": "Một âm tiết = <b>thanh mẫu</b> (phụ âm đầu) + <b>vận mẫu</b> (phần vần) + <b>thanh điệu</b>.<br>Ví dụ: <b>mā</b> = m + a + thanh 1; <b>hǎo</b> = h + ao + thanh 3."},
+      {"h": "Cảnh báo cho người Việt", "p": "Pinyin dùng chữ cái giống tiếng Việt nhưng <b>đọc khác</b>! Ví dụ: <b>d</b> đọc gần “t”, <b>t</b> đọc gần “th”, <b>h</b> đọc gần “kh”, <b>x</b> đọc gần “x” bẹt môi, <b>q</b> đọc gần “ch” bật hơi. Hãy luôn nghe âm thanh, đừng đọc theo thói quen."},
+      {"h": "Đặt dấu thanh", "p": "Dấu thanh đặt trên nguyên âm chính theo thứ tự ưu tiên: <b>a &gt; o &gt; e &gt; i/u/ü</b>. Ví dụ: hǎo, duō, xiè. Riêng cặp <b>iu</b> và <b>ui</b> thì đặt dấu trên chữ đứng sau: liù, guì."}
+     ],
+     "vocab": ["nihao", "xiexie"],
+     "sentences": [
+      {"zh": "妈妈骂马吗？", "py": "Māma mà mǎ ma?", "vi": "Mẹ mắng con ngựa à? (câu luyện thanh điệu)"}
+     ],
+     "links": [{"route": "#/pinyin", "label": "Mở Học viện Pinyin"}]
+    },
+    {
+     "id": "l0-4", "title": "Cách học với ứng dụng", "icon": "🧭",
+     "summary": "Lộ trình học mỗi ngày, ý nghĩa các biểu tượng âm thanh và cách ôn tập.",
+     "goals": ["Biết sự khác nhau giữa bản ghi người thật và giọng máy", "Dùng được nút tốc độ, ẩn/hiện Pinyin", "Có lộ trình 15 phút mỗi ngày"],
+     "blocks": [
+      {"h": "Hai loại âm thanh", "p": "🎙️ <b>Bản ghi người thật</b>: được thu âm bởi người bản xứ (nguồn mở, ghi rõ ở mục Giấy phép).<br>🤖 <b>Giọng máy</b>: giọng đọc tổng hợp của trình duyệt (zh-CN). Dùng khi chưa có bản ghi. Ứng dụng luôn hiển thị rõ đang dùng loại nào."},
+      {"h": "Công cụ trên thanh trên cùng", "p": "• Nút <b>Pinyin</b> và <b>汉字</b>: bật/tắt để tự kiểm tra trí nhớ.<br>• <b>Tốc độ</b> 0.6x–1.2x: nghe chậm khi mới học.<br>• Chọn <b>giọng đọc</b> tiếng Trung có sẵn trên máy bạn."},
+      {"h": "Lộ trình gợi ý mỗi ngày", "p": "1) 5 phút <b>Ôn tập</b> các từ đến hạn.<br>2) 5 phút học <b>bài mới</b> hoặc <b>từ vựng</b> mới.<br>3) 5 phút <b>trò chơi</b>, <b>luyện nghe</b> hoặc <b>luyện nói</b>.<br>Học đều mỗi ngày giúp bạn giữ <b>chuỗi ngày học</b> 🔥."},
+      {"h": "Ôn tập ngắt quãng", "p": "Khi ôn một từ, bạn tự đánh giá: <b>Quên / Khó / Nhớ / Dễ</b>. Từ càng nhớ tốt thì lần ôn sau càng xa. Từ chỉ được tính là <b>Thành thạo</b> khi bạn đã nhớ nó qua nhiều lần ôn cách nhau nhiều ngày — không phải chỉ vì đã mở thẻ."}
+     ],
+     "vocab": [],
+     "sentences": [],
+     "links": [{"route": "#/review", "label": "Mở Ôn tập"}, {"route": "#/progress", "label": "Xem Tiến độ"}]
+    }
+   ]
+  },
+  {
+   "id": 1, "title": "Cấp 1 — Học viện Pinyin", "icon": "🔤", "color": "#ff8fa3",
+   "desc": "Thanh điệu, thanh mẫu, vận mẫu và các lỗi phát âm thường gặp của người Việt.",
+   "lessons": [
+    {
+     "id": "l1-1", "title": "Bốn thanh điệu và thanh nhẹ", "icon": "🎵",
+     "summary": "Thanh điệu thay đổi nghĩa của từ: mā (mẹ), má (cây gai), mǎ (ngựa), mà (mắng).",
+     "goals": ["Nghe và phân biệt 4 thanh", "Biết thanh nhẹ", "Biết biến điệu của thanh 3, 不 và 一"],
+     "blocks": [
+      {"h": "Thanh 1 — ā (cao, bằng)", "p": "Giữ giọng <b>cao và đều</b> như khi hát một nốt dài. Gần thanh ngang của tiếng Việt nhưng <b>cao hơn</b>. Ví dụ: 妈 mā (mẹ)."},
+      {"h": "Thanh 2 — á (đi lên)", "p": "Giọng <b>đi lên</b> từ trung bình lên cao, giống khi hỏi “Hả?”. Gần với <b>thanh sắc</b>. Ví dụ: 麻 má (cây gai)."},
+      {"h": "Thanh 3 — ǎ (xuống thấp rồi lên)", "p": "Giọng <b>hạ xuống thấp</b> rồi hơi lên. Gần <b>thanh hỏi</b>. Khi nói nhanh, thường chỉ đọc phần thấp (gọi là “nửa thanh 3”). Ví dụ: 马 mǎ (ngựa)."},
+      {"h": "Thanh 4 — à (rơi mạnh)", "p": "Giọng <b>bắt đầu rất cao rồi rơi nhanh, dứt khoát</b> như khi ra lệnh. Người Việt hay đọc thành thanh huyền (quá thấp, quá chậm) — hãy bắt đầu cao hơn. Ví dụ: 骂 mà (mắng)."},
+      {"h": "Thanh nhẹ — a (không dấu)", "p": "Đọc <b>ngắn và nhẹ</b>, không có dấu: 吗 ma, 妈妈 māma, 谢谢 xièxie."},
+      {"h": "Biến điệu", "p": "• Hai thanh 3 đi liền: thanh 3 đầu đọc thành <b>thanh 2</b>: 你好 nǐ hǎo → đọc “ní hǎo” (vẫn viết nǐ hǎo).<br>• 不 bù trước thanh 4 đọc thành <b>bú</b>: 不是 bú shì.<br>• 一 yī trước thanh 4 đọc <b>yí</b> (一个 yí ge), trước thanh 1, 2, 3 đọc <b>yì</b> (一杯 yì bēi). Trong ứng dụng, dấu của 一 và 不 trong câu được ghi theo cách đọc thực tế."}
+     ],
+     "vocab": ["mama", "ma", "bu", "yi"],
+     "sentences": [
+      {"zh": "妈妈骂马吗？", "py": "Māma mà mǎ ma?", "vi": "Mẹ mắng con ngựa à?"},
+      {"zh": "你好！", "py": "Nǐ hǎo!", "vi": "Xin chào! (đọc: ní hǎo)"},
+      {"zh": "我不是老师。", "py": "Wǒ bú shì lǎoshī.", "vi": "Tôi không phải là giáo viên."}
+     ],
+     "links": [{"route": "#/pinyin/tones", "label": "Luyện thanh điệu"}, {"route": "#/games/tone", "label": "Trò chơi nhận diện thanh"}]
+    },
+    {
+     "id": "l1-2", "title": "Thanh mẫu (声母)", "icon": "🅱️",
+     "summary": "21 phụ âm đầu, chia theo vị trí phát âm, kèm so sánh với tiếng Việt.",
+     "goals": ["Đọc đúng 21 thanh mẫu", "Phân biệt âm bật hơi và không bật hơi", "Phân biệt nhóm j q x, z c s và zh ch sh r"],
+     "blocks": [
+      {"h": "Âm bật hơi", "p": "Các cặp <b>b–p, d–t, g–k, j–q, z–c, zh–ch</b> chỉ khác nhau ở chỗ <b>có bật hơi</b> hay không. Đặt tờ giấy trước miệng: đọc <b>p, t, k, q, c, ch</b> thì tờ giấy phải rung mạnh."},
+      {"h": "Âm môi: b p m f", "p": "<b>b</b> đọc gần “p” nhẹ (không phải b tiếng Việt), <b>p</b> là “p” bật hơi, <b>m</b> như m, <b>f</b> như ph."},
+      {"h": "Âm đầu lưỡi: d t n l", "p": "<b>d</b> đọc gần “t” tiếng Việt, <b>t</b> đọc gần “th”, <b>n</b> như n, <b>l</b> như l."},
+      {"h": "Âm cuống lưỡi: g k h", "p": "<b>g</b> gần “c/k”, <b>k</b> là “k” bật hơi mạnh, <b>h</b> gần “kh” tiếng Việt."},
+      {"h": "Âm mặt lưỡi: j q x", "p": "<b>j</b> gần “ch” (không bật hơi), <b>q</b> gần “ch” bật hơi, <b>x</b> gần “x” với môi dẹt. Chỉ đi với i và ü."},
+      {"h": "Âm đầu lưỡi trước: z c s", "p": "<b>z</b> gần “ch” đọc bằng đầu lưỡi (giống “tz”), <b>c</b> là “ts” bật hơi, <b>s</b> như “x”."},
+      {"h": "Âm uốn lưỡi: zh ch sh r", "p": "Cong đầu lưỡi lên vòm miệng: <b>zh</b> gần “tr”, <b>ch</b> gần “tr” bật hơi, <b>sh</b> gần “s” uốn lưỡi, <b>r</b> gần “r” uốn lưỡi nhưng không rung."}
+     ],
+     "vocab": ["ba", "ta_he", "ge", "qi", "shi", "ren"],
+     "sentences": [],
+     "links": [{"route": "#/pinyin/initials", "label": "Bảng thanh mẫu có âm thanh"}]
+    },
+    {
+     "id": "l1-3", "title": "Vận mẫu (韵母)", "icon": "🅰️",
+     "summary": "Vận mẫu đơn, vận mẫu kép, vận mẫu mũi và quy tắc viết y, w, ü.",
+     "goals": ["Đọc đúng 6 vận mẫu đơn", "Đọc vận mẫu kép và vận mẫu mũi", "Biết quy tắc viết y/w và khi nào u là ü"],
+     "blocks": [
+      {"h": "Vận mẫu đơn: a o e i u ü", "p": "<b>a</b> như a; <b>o</b> gần “ua/uô”; <b>e</b> gần “ưa/ơ” (không phải e tiếng Việt!); <b>i</b> như i; <b>u</b> như u; <b>ü</b> đọc “i” nhưng <b>tròn môi</b>, gần “uy”."},
+      {"h": "Vận mẫu kép", "p": "<b>ai</b> như “ai”, <b>ei</b> như “ây”, <b>ao</b> như “ao”, <b>ou</b> như “âu”."},
+      {"h": "Vận mẫu mũi", "p": "<b>an</b> như “an”, <b>en</b> như “ân”, <b>ang</b> như “ang”, <b>eng</b> như “âng”, <b>ong</b> như “ung”, <b>ing</b> gần “inh”, <b>ian</b> đọc gần “iên” (không đọc “i-an”)."},
+      {"h": "Quy tắc y, w", "p": "Khi không có thanh mẫu: i → <b>yi</b>, ia → <b>ya</b>, u → <b>wu</b>, ua → <b>wa</b>, ü → <b>yu</b>, üe → <b>yue</b>. Nên 鱼 viết <b>yú</b> nhưng đọc là ü."},
+      {"h": "Khi nào u là ü?", "p": "Sau <b>j, q, x, y</b>, chữ u luôn là <b>ü</b> (bỏ hai chấm khi viết): ju, qu, xu, yu. Chỉ sau <b>n, l</b> mới viết rõ ü để phân biệt: nǚ (nữ) ≠ nǔ, lǜ ≠ lù."},
+      {"h": "Chữ i đặc biệt", "p": "Sau <b>z c s</b> và <b>zh ch sh r</b>, chữ i <b>không</b> đọc là “i” mà đọc gần “ư”: zì, cí, sì, zhī, chī, shì, rì."}
+     ],
+     "vocab": ["yu", "nver", "chi", "si", "liu", "gui"],
+     "sentences": [],
+     "links": [{"route": "#/pinyin/finals", "label": "Bảng vận mẫu có âm thanh"}, {"route": "#/pinyin/builder", "label": "Ghép âm tiết"}]
+    },
+    {
+     "id": "l1-4", "title": "Lỗi phát âm thường gặp của người Việt", "icon": "⚠️",
+     "summary": "Những âm người Việt dễ đọc sai nhất và cách sửa.",
+     "goals": ["Nhận ra 8 lỗi phát âm phổ biến", "Tự luyện bằng các cặp tối thiểu"],
+     "blocks": [
+      {"h": "Đọc d, t như đ, t tiếng Việt", "p": "Pinyin <b>d</b> ≈ “t”, <b>t</b> ≈ “th”. 大 dà đọc gần “tà”, 他 tā gần “tha”."},
+      {"h": "Đọc h như h tiếng Việt", "p": "Pinyin <b>h</b> có ma sát ở cuống lưỡi, gần “kh”: 好 hǎo gần “khảo”."},
+      {"h": "Đọc e như e tiếng Việt", "p": "Pinyin <b>e</b> gần “ưa/ơ”: 喝 hē gần “khưa”, 哥 gē gần “cưa”."},
+      {"h": "Đọc ian thành “i-an”", "p": "<b>ian</b> đọc gần “iên”: 天 tiān gần “thiên”, 见 jiàn gần “chiên”."},
+      {"h": "Không phân biệt zh/z, ch/c, sh/s", "p": "Nhóm <b>zh ch sh</b> phải cong lưỡi; nhóm <b>z c s</b> để lưỡi phẳng sau răng. 是 shì ≠ 四 sì."},
+      {"h": "Quên bật hơi", "p": "p, t, k, q, c, ch phải có luồng hơi mạnh: 跑 pǎo ≠ 宝 bǎo, 兔 tù ≠ 肚 dù."},
+      {"h": "Thanh 4 quá thấp, thanh 1 không đủ cao", "p": "Thanh 4 bắt đầu từ cao nhất rồi rơi mạnh, không giống thanh huyền. Thanh 1 phải giữ cao suốt."},
+      {"h": "Đọc ü thành u", "p": "鱼 yú, 去 qù, 女 nǚ đều có âm <b>ü</b> tròn môi, không phải “u”."}
+     ],
+     "vocab": ["da", "ta_she", "hao3", "he", "zaijian", "shi", "si", "qu"],
+     "sentences": [
+      {"zh": "四是四，十是十。", "py": "Sì shì sì, shí shì shí.", "vi": "Bốn là bốn, mười là mười. (luyện s / sh)"}
+     ],
+     "links": [{"route": "#/pinyin/mistakes", "label": "Luyện các cặp dễ nhầm"}]
+    }
+   ]
+  },
+  {
+   "id": 2, "title": "Cấp 2 — Những từ đầu tiên", "icon": "💬", "color": "#ffb347",
+   "desc": "Chào hỏi, cảm ơn, xin lỗi, số đếm, đại từ, động từ cơ bản và câu hỏi có/không.",
+   "lessons": [
+    {
+     "id": "l2-1", "title": "Chào hỏi", "icon": "👋",
+     "summary": "Chào bạn bè, chào thầy cô, chào buổi sáng, tạm biệt.",
+     "goals": ["Chào hỏi lịch sự với 你好 / 您好", "Chào theo thời điểm trong ngày", "Tạm biệt và hẹn gặp lại"],
+     "blocks": [
+      {"h": "你好 và 您好", "p": "<b>你好</b> dùng với bạn bè, người ngang hàng. <b>您好</b> dùng với người lớn tuổi, thầy cô, khách hàng — thể hiện sự kính trọng."},
+      {"h": "Chào nhiều người", "p": "Thêm 们 (men) để chỉ số nhiều: <b>你们好</b> (chào các bạn), <b>大家好</b> (chào mọi người)."},
+      {"h": "Chào + danh xưng", "p": "Người Trung Quốc hay đặt danh xưng trước lời chào: <b>老师好</b>, <b>妈妈，早上好</b>."}
+     ],
+     "vocab": ["nihao", "ninhao", "nimen", "dajia", "zaoshanghao", "wanshanghao", "zaijian", "mingtianjian", "huanying"],
+     "sentences": [
+      {"zh": "老师好！", "py": "Lǎoshī hǎo!", "vi": "Em chào thầy/cô!"},
+      {"zh": "大家早上好！", "py": "Dàjiā zǎoshang hǎo!", "vi": "Chào buổi sáng mọi người!"}
+     ],
+     "dialogue": "d01"
+    },
+    {
+     "id": "l2-2", "title": "Cảm ơn và xin lỗi", "icon": "🙏",
+     "summary": "谢谢、不客气、对不起、没关系 — bốn câu lịch sự quan trọng nhất.",
+     "goals": ["Cảm ơn và đáp lại lời cảm ơn", "Xin lỗi và đáp lại lời xin lỗi", "Dùng 请 để mời / nhờ lịch sự"],
+     "blocks": [
+      {"h": "Cặp câu cần nhớ", "p": "谢谢 → <b>不客气</b> (Không có gì).<br>对不起 → <b>没关系</b> (Không sao)."},
+      {"h": "请 — xin mời, vui lòng", "p": "Đặt <b>请</b> trước động từ để lời nói lịch sự hơn: 请坐 (mời ngồi), 请喝茶 (mời uống trà), 请问 (xin hỏi)."}
+     ],
+     "vocab": ["xiexie", "bukeqi", "duibuqi", "meiguanxi", "qing"],
+     "sentences": [
+      {"zh": "请喝茶。", "py": "Qǐng hē chá.", "vi": "Mời uống trà."},
+      {"zh": "请问，你是老师吗？", "py": "Qǐngwèn, nǐ shì lǎoshī ma?", "vi": "Xin hỏi, bạn là giáo viên phải không?"}
+     ],
+     "dialogue": "d02"
+    },
+    {
+     "id": "l2-3", "title": "Số đếm", "icon": "🔢",
+     "summary": "Đếm từ 0 đến 100 và cách dùng 二 / 两.",
+     "goals": ["Đếm từ 0 đến 10", "Ghép số đến 100", "Phân biệt 二 và 两"],
+     "blocks": [
+      {"h": "Ghép số giống tiếng Việt", "p": "11 = 十一 (mười một), 20 = 二十 (hai mươi), 35 = 三十五, 99 = 九十九, 100 = 一百. Quy tắc giống hệt cách đếm tiếng Việt!"},
+      {"h": "二 hay 两?", "p": "<b>二 (èr)</b> dùng khi đếm, đọc số, số thứ tự: 一、二、三; 二月 (tháng hai).<br><b>两 (liǎng)</b> dùng trước lượng từ để chỉ số lượng: 两个人 (hai người), 两杯茶 (hai cốc trà)."},
+      {"h": "Hỏi số lượng", "p": "<b>几</b> hỏi số nhỏ (thường dưới 10): 你家有几口人？<br><b>多少</b> hỏi số bất kỳ: 你们学校有多少学生？"}
+     ],
+     "vocab": ["ling", "yi", "er", "san", "si", "wu", "liu", "qi", "ba", "jiu", "shi_ten", "bai", "liang", "ji", "duoshao"],
+     "sentences": [
+      {"zh": "一、二、三、四、五。", "py": "Yī, èr, sān, sì, wǔ.", "vi": "Một, hai, ba, bốn, năm."},
+      {"zh": "我二十五岁。", "py": "Wǒ èrshíwǔ suì.", "vi": "Tôi hai mươi lăm tuổi."}
+     ]
+    },
+    {
+     "id": "l2-4", "title": "Đại từ nhân xưng", "icon": "🙋",
+     "summary": "Tôi, bạn, anh ấy, cô ấy, chúng tôi… và 这 / 那.",
+     "goals": ["Dùng đúng 我、你、您、他、她", "Tạo số nhiều với 们", "Chỉ vật với 这 / 那"],
+     "blocks": [
+      {"h": "Đơn giản hơn tiếng Việt", "p": "Tiếng Việt có rất nhiều cách xưng hô (anh, chị, em, cô, chú…). Tiếng Trung đơn giản hơn: <b>我</b> (tôi) và <b>你</b> (bạn) dùng được với hầu hết mọi người; với người cần kính trọng dùng <b>您</b>."},
+      {"h": "他 và 她", "p": "Hai chữ đều đọc <b>tā</b>. 他 (bộ nhân 亻) chỉ nam, 她 (bộ nữ 女) chỉ nữ. Khi nghe không phân biệt được — chỉ khác khi viết."},
+      {"h": "Số nhiều với 们", "p": "我 → <b>我们</b> (chúng tôi), 你 → <b>你们</b> (các bạn), 他 → <b>他们</b> (họ)."},
+      {"h": "这 và 那", "p": "<b>这</b> (zhè) = này, đây — ở gần. <b>那</b> (nà) = kia, đó — ở xa. 这是我的书。那是什么？"}
+     ],
+     "vocab": ["wo", "ni", "nin", "ta_he", "ta_she", "women", "nimen", "tamen", "zhe", "na"],
+     "sentences": [
+      {"zh": "我们是朋友。", "py": "Wǒmen shì péngyou.", "vi": "Chúng tôi là bạn bè."},
+      {"zh": "那是我的手机。", "py": "Nà shì wǒ de shǒujī.", "vi": "Kia là điện thoại của tôi."}
+     ]
+    },
+    {
+     "id": "l2-5", "title": "Động từ cơ bản", "icon": "🏃",
+     "summary": "Ăn, uống, đi, đến, xem, nghe, nói, mua, thích, muốn.",
+     "goals": ["Dùng 15 động từ thông dụng", "Đặt câu Chủ ngữ + Động từ + Tân ngữ"],
+     "blocks": [
+      {"h": "Động từ không chia", "p": "Tiếng Trung giống tiếng Việt: động từ <b>không thay đổi</b> theo ngôi hay thì. 我吃 / 他吃 / 我们吃 đều là 吃."},
+      {"h": "想 và 要", "p": "<b>想</b> + động từ: muốn (mong muốn nhẹ nhàng) — 我想去中国。<br><b>要</b> + danh từ/động từ: muốn, cần (dứt khoát, dùng khi gọi món, mua hàng) — 我要一杯茶。"}
+     ],
+     "vocab": ["shi", "you", "zai", "chi", "he", "qu", "lai", "kan", "ting", "shuo", "mai", "xihuan", "xiang", "yao", "zuo_do"],
+     "sentences": [
+      {"zh": "我喜欢喝茶。", "py": "Wǒ xǐhuan hē chá.", "vi": "Tôi thích uống trà."},
+      {"zh": "他去商店买东西。", "py": "Tā qù shāngdiàn mǎi dōngxi.", "vi": "Anh ấy đến cửa hàng mua đồ."}
+     ],
+     "grammar": ["g-svo"]
+    },
+    {
+     "id": "l2-6", "title": "Câu hỏi có / không", "icon": "❓",
+     "summary": "Thêm 吗 vào cuối câu để hỏi; trả lời bằng cách lặp lại động từ.",
+     "goals": ["Đặt câu hỏi với 吗", "Trả lời khẳng định và phủ định", "Hỏi lại với 呢"],
+     "blocks": [
+      {"h": "Công thức", "p": "Câu trần thuật + <b>吗</b>？<br>你是学生。→ 你是学生<b>吗</b>？"},
+      {"h": "Trả lời", "p": "Tiếng Trung thường không nói “có/không” chung chung mà <b>lặp lại động từ</b>: 你喝茶吗？— <b>喝</b>。/ <b>不喝</b>。 你是老师吗？— <b>是</b>。/ <b>不是</b>。"},
+      {"h": "呢 — còn … thì sao?", "p": "我很好，你<b>呢</b>？ = Tôi khỏe, còn bạn?"}
+     ],
+     "vocab": ["ma", "ne", "bu", "hen", "ye", "dou"],
+     "sentences": [
+      {"zh": "你喝咖啡吗？", "py": "Nǐ hē kāfēi ma?", "vi": "Bạn uống cà phê không?"},
+      {"zh": "不喝，我喝茶。", "py": "Bù hē, wǒ hē chá.", "vi": "Không, tôi uống trà."}
+     ],
+     "grammar": ["g-ma", "g-ne"]
+    }
+   ]
+  },
+  {
+   "id": 3, "title": "Cấp 3 — Cuộc sống hằng ngày", "icon": "🏡", "color": "#5ccfb0",
+   "desc": "Gia đình, nghề nghiệp, đồ ăn thức uống, mua sắm, thời gian và ngày tháng.",
+   "lessons": [
+    {
+     "id": "l3-1", "title": "Gia đình", "icon": "👨‍👩‍👧",
+     "summary": "Bố mẹ, anh chị em, ông bà — và cách hỏi nhà bạn có mấy người.",
+     "goals": ["Gọi tên các thành viên gia đình", "Hỏi và trả lời 你家有几口人？", "Dùng 有 / 没有"],
+     "blocks": [
+      {"h": "Anh chị em", "p": "Tiếng Trung phân biệt rõ: <b>哥哥</b> anh trai, <b>姐姐</b> chị gái, <b>弟弟</b> em trai, <b>妹妹</b> em gái."},
+      {"h": "口 — lượng từ cho người trong nhà", "p": "Khi đếm thành viên gia đình dùng <b>口</b>: 我家有四口人。 Trong các trường hợp khác dùng 个: 三个朋友."},
+      {"h": "Bỏ 的 với người thân", "p": "Với người thân và nơi thân thuộc thường bỏ 的: <b>我妈妈</b>, <b>我家</b> (thay vì 我的妈妈)."}
+     ],
+     "vocab": ["baba", "mama", "gege", "jiejie", "didi", "meimei", "yeye", "nainai", "erzi", "nver", "jia", "zhangfu", "qizi", "kou"],
+     "sentences": [
+      {"zh": "我家有五口人。", "py": "Wǒ jiā yǒu wǔ kǒu rén.", "vi": "Nhà tôi có năm người."},
+      {"zh": "我没有姐姐。", "py": "Wǒ méiyǒu jiějie.", "vi": "Tôi không có chị gái."}
+     ],
+     "dialogue": "d04",
+     "grammar": ["g-you"]
+    },
+    {
+     "id": "l3-2", "title": "Con người và nghề nghiệp", "icon": "🧑‍💼",
+     "summary": "Giáo viên, bác sĩ, kỹ sư, tài xế… và câu hỏi 你做什么工作？",
+     "goals": ["Nói nghề nghiệp của mình", "Hỏi nghề nghiệp người khác", "Nói nơi làm việc với 在…工作"],
+     "blocks": [
+      {"h": "Hỏi nghề nghiệp", "p": "<b>你做什么工作？</b> (Bạn làm nghề gì?) — Trả lời: 我是 + nghề: 我是老师。"},
+      {"h": "Nơi làm việc", "p": "Nơi chốn đứng <b>trước</b> động từ: 我<b>在医院</b>工作 (Tôi làm việc ở bệnh viện). Không nói 我工作在医院."}
+     ],
+     "vocab": ["ren", "pengyou", "laoshi", "xuesheng", "yisheng", "tongxue", "xiansheng", "siji", "fuwuyuan", "jingcha", "chushi", "gongchengshi", "gongzuo"],
+     "sentences": [
+      {"zh": "你做什么工作？", "py": "Nǐ zuò shénme gōngzuò?", "vi": "Bạn làm nghề gì?"},
+      {"zh": "我是老师，在学校工作。", "py": "Wǒ shì lǎoshī, zài xuéxiào gōngzuò.", "vi": "Tôi là giáo viên, làm việc ở trường học."}
+     ],
+     "dialogue": "d11",
+     "grammar": ["g-time-place"]
+    },
+    {
+     "id": "l3-3", "title": "Đồ ăn và đồ uống", "icon": "🍜",
+     "summary": "Cơm, mì, sủi cảo, trà, cà phê… và cách nói mình thích ăn gì.",
+     "goals": ["Gọi tên 15 món ăn, đồ uống", "Nói sở thích với 喜欢", "Phân biệt 吃 và 喝"],
+     "blocks": [
+      {"h": "吃 và 喝", "p": "<b>吃</b> (ăn) dùng với đồ ăn: 吃米饭、吃面条. <b>喝</b> (uống) dùng với đồ uống: 喝水、喝茶、喝咖啡."},
+      {"h": "Hỏi sở thích", "p": "你喜欢吃什么？ — 我喜欢吃饺子。"}
+     ],
+     "vocab": ["mifan", "miantiao", "baozi", "jiaozi", "jidan", "yu", "rou", "cai", "mianbao", "pingguo", "shuiguo", "shui", "cha", "kafei", "niunai", "guozhi"],
+     "sentences": [
+      {"zh": "你喜欢吃什么？", "py": "Nǐ xǐhuan chī shénme?", "vi": "Bạn thích ăn gì?"},
+      {"zh": "我喜欢吃饺子，也喜欢吃面条。", "py": "Wǒ xǐhuan chī jiǎozi, yě xǐhuan chī miàntiáo.", "vi": "Tôi thích ăn sủi cảo, cũng thích ăn mì."}
+     ],
+     "dialogue": "d09"
+    },
+    {
+     "id": "l3-4", "title": "Mua sắm", "icon": "🛍️",
+     "summary": "Tiền, giá cả, đắt, rẻ — đi mua quần áo và đồ dùng.",
+     "goals": ["Hỏi giá với 多少钱", "Nói đắt / rẻ", "Dùng 块 khi nói giá"],
+     "blocks": [
+      {"h": "Tiền Trung Quốc", "p": "Đơn vị là 元 (yuán), khi nói hằng ngày dùng <b>块</b> (kuài). 二十块 = 20 tệ."},
+      {"h": "Mặc cả", "p": "<b>太贵了！</b> (Đắt quá!) — <b>便宜一点儿吧。</b> (Rẻ hơn chút đi.)"}
+     ],
+     "vocab": ["qian", "kuai", "dongxi", "shangdian", "yifu", "gui", "pianyi", "duoshaoqian", "shouji", "beizi", "shu", "mai", "mai4"],
+     "sentences": [
+      {"zh": "这件衣服多少钱？", "py": "Zhè jiàn yīfu duōshao qián?", "vi": "Bộ quần áo này bao nhiêu tiền?"},
+      {"zh": "太贵了！", "py": "Tài guì le!", "vi": "Đắt quá!"}
+     ],
+     "dialogue": "d12"
+    },
+    {
+     "id": "l3-5", "title": "Thời gian và ngày tháng", "icon": "📅",
+     "summary": "Hôm nay, ngày mai, giờ giấc, thứ, ngày, tháng, năm.",
+     "goals": ["Nói giờ với 点 / 分", "Nói thứ trong tuần", "Nói ngày tháng theo thứ tự năm → tháng → ngày"],
+     "blocks": [
+      {"h": "Thứ tự ngày tháng ngược tiếng Việt", "p": "Tiếng Trung nói từ lớn đến nhỏ: <b>năm → tháng → ngày</b>.<br>2026年5月20号 = ngày 20 tháng 5 năm 2026."},
+      {"h": "Các thứ trong tuần", "p": "星期 + số: 星期一 (thứ Hai), 星期二 (thứ Ba) … 星期六 (thứ Bảy). Chủ nhật: <b>星期天</b> hoặc 星期日."},
+      {"h": "Giờ", "p": "八点 = 8 giờ; 八点半 = 8 giờ rưỡi; 八点十分 = 8 giờ 10 phút. Hỏi: 现在几点？"}
+     ],
+     "vocab": ["jintian", "mingtian", "zuotian", "xianzai", "dian", "fenzhong", "nian", "yue", "hao", "xingqi", "shangwu", "xiawu", "wanshang", "zaoshang", "shihou"],
+     "sentences": [
+      {"zh": "今天五月二十号，星期三。", "py": "Jīntiān wǔ yuè èrshí hào, xīngqīsān.", "vi": "Hôm nay là ngày 20 tháng 5, thứ Tư."},
+      {"zh": "现在八点半。", "py": "Xiànzài bā diǎn bàn.", "vi": "Bây giờ là tám giờ rưỡi."}
+     ],
+     "dialogue": "d08"
+    }
+   ]
+  },
+  {
+   "id": 4, "title": "Cấp 4 — Giao tiếp", "icon": "🗣️", "color": "#b08cff",
+   "desc": "Giới thiệu bản thân, gọi món, hỏi giá, hỏi đường, nói về hoạt động hằng ngày.",
+   "lessons": [
+    {
+     "id": "l4-1", "title": "Giới thiệu bản thân", "icon": "🪪",
+     "summary": "Tên, quốc tịch, nghề nghiệp — đoạn tự giới thiệu đầu tiên của bạn.",
+     "goals": ["Nói tên với 我叫", "Nói quốc tịch với 我是…人", "Nói “rất vui được làm quen”"],
+     "blocks": [
+      {"h": "Mẫu tự giới thiệu", "p": "你好！我叫 ___。我是越南人。我是 ___ (nghề)。认识你很高兴！"},
+      {"h": "Tên người Việt bằng tiếng Trung", "p": "Họ người Việt có chữ Hán tương ứng: Nguyễn 阮 (Ruǎn), Trần 陈 (Chén), Lê 黎 (Lí), Phạm 范 (Fàn), Hoàng 黄 (Huáng). Ví dụ: Nguyễn Minh = 阮明 (Ruǎn Míng)."},
+      {"h": "Hỏi quốc tịch", "p": "你是哪国人？ — 我是越南人。 (国 = nước, 人 = người)"}
+     ],
+     "vocab": ["jiao", "mingzi", "shi", "ren", "renshi", "gaoxing", "zhongguo", "yuenan", "xuesheng", "na3"],
+     "sentences": [
+      {"zh": "我叫阮明，我是越南人。", "py": "Wǒ jiào Ruǎn Míng, wǒ shì Yuènán rén.", "vi": "Tôi tên là Nguyễn Minh, tôi là người Việt Nam."},
+      {"zh": "认识你很高兴！", "py": "Rènshi nǐ hěn gāoxìng!", "vi": "Rất vui được làm quen với bạn!"}
+     ],
+     "dialogue": "d03"
+    },
+    {
+     "id": "l4-2", "title": "Gọi món", "icon": "🍽️",
+     "summary": "Vào nhà hàng, gọi món, gọi đồ uống và thanh toán.",
+     "goals": ["Gọi món với 我要…", "Gọi phục vụ và tính tiền", "Khen món ăn ngon"],
+     "blocks": [
+      {"h": "Câu then chốt", "p": "<b>我要</b> + số + lượng từ + món: 我要一碗米饭、两杯茶。<br>Gọi phục vụ: <b>服务员！</b> Tính tiền: <b>买单！</b>"},
+      {"h": "Khen món ăn", "p": "很好吃！(Rất ngon!) — 太好吃了！(Ngon quá!)"}
+     ],
+     "vocab": ["fuwuyuan", "yao", "cai", "mifan", "cha", "kafei", "bei", "haochi", "chifan", "fandian"],
+     "sentences": [
+      {"zh": "服务员，我要一碗面条。", "py": "Fúwùyuán, wǒ yào yì wǎn miàntiáo.", "vi": "Phục vụ ơi, cho tôi một bát mì."},
+      {"zh": "太好吃了！", "py": "Tài hǎochī le!", "vi": "Ngon quá!"}
+     ],
+     "dialogue": "d05"
+    },
+    {
+     "id": "l4-3", "title": "Hỏi giá và mặc cả", "icon": "💰",
+     "summary": "Mua trái cây ở chợ: hỏi giá theo cân, trả giá, tính tổng.",
+     "goals": ["Hỏi … 多少钱一斤？", "Trả giá lịch sự", "Hiểu 一共 (tổng cộng)"],
+     "blocks": [
+      {"h": "斤 — cân Trung Quốc", "p": "1 斤 (jīn) = 500 g. Ở chợ giá thường tính theo 斤: 苹果多少钱一斤？"},
+      {"h": "Tổng cộng", "p": "<b>一共</b> (yígòng) = tổng cộng: 一共多少钱？"}
+     ],
+     "vocab": ["duoshaoqian", "kuai", "gui", "pianyi", "xiangjiao", "pingguo", "xigua", "liang", "duoshao"],
+     "sentences": [
+      {"zh": "苹果多少钱一斤？", "py": "Píngguǒ duōshao qián yì jīn?", "vi": "Táo bao nhiêu tiền một cân?"},
+      {"zh": "一共多少钱？", "py": "Yígòng duōshao qián?", "vi": "Tổng cộng bao nhiêu tiền?"}
+     ],
+     "dialogue": "d06"
+    },
+    {
+     "id": "l4-4", "title": "Hỏi đường", "icon": "🧭",
+     "summary": "Hỏi … 在哪儿？ và hiểu chỉ dẫn trái, phải, phía trước.",
+     "goals": ["Hỏi vị trí với 在哪儿", "Hiểu 左边、右边、前面、后面", "Hỏi xa hay gần"],
+     "blocks": [
+      {"h": "Công thức hỏi đường", "p": "<b>请问</b>，+ địa điểm + <b>在哪儿</b>？ — 请问，银行在哪儿？"},
+      {"h": "Chỉ đường", "p": "一直往前走 (cứ đi thẳng), 在左边 (ở bên trái), 在右边 (ở bên phải), 在前面 (ở phía trước)."}
+     ],
+     "vocab": ["nar", "zher", "nar4", "zuobian", "youbian", "qianmian", "houmian", "yuan", "jin", "xishoujian", "yinhang", "chaoshi", "yiyuan", "huochezhan"],
+     "sentences": [
+      {"zh": "请问，洗手间在哪儿？", "py": "Qǐngwèn, xǐshǒujiān zài nǎr?", "vi": "Xin hỏi, nhà vệ sinh ở đâu?"},
+      {"zh": "银行在超市左边。", "py": "Yínháng zài chāoshì zuǒbian.", "vi": "Ngân hàng ở bên trái siêu thị."}
+     ],
+     "dialogue": "d07",
+     "grammar": ["g-zai"]
+    },
+    {
+     "id": "l4-5", "title": "Hoạt động hằng ngày", "icon": "⏰",
+     "summary": "Mấy giờ dậy, đi làm thế nào, buổi tối làm gì.",
+     "goals": ["Kể lịch trình một ngày", "Đặt thời gian trước động từ", "Nói phương tiện với 坐 / 开车"],
+     "blocks": [
+      {"h": "Thời gian đứng trước động từ", "p": "Chủ ngữ + <b>thời gian</b> + động từ: 我<b>七点</b>吃早饭。 (Tôi ăn sáng lúc 7 giờ.)"},
+      {"h": "Phương tiện", "p": "<b>坐</b> + xe/tàu/máy bay + 去 + nơi: 我坐出租车去机场。 Tự lái: 我<b>开车</b>去。"}
+     ],
+     "vocab": ["shuijiao", "gongzuo", "xuexi", "kan", "ting", "dadianhua", "kaiche", "zuo_sit", "chuzuche", "feiji", "zaoshang", "wanshang", "dian"],
+     "sentences": [
+      {"zh": "我每天七点吃早饭。", "py": "Wǒ měitiān qī diǎn chī zǎofàn.", "vi": "Hằng ngày tôi ăn sáng lúc bảy giờ."},
+      {"zh": "我坐飞机去北京。", "py": "Wǒ zuò fēijī qù Běijīng.", "vi": "Tôi đi máy bay đến Bắc Kinh."}
+     ],
+     "dialogue": "d13",
+     "grammar": ["g-time-place"]
+    }
+   ]
+  },
+  {
+   "id": 5, "title": "Cấp 5 — Ngữ pháp cơ bản", "icon": "🧩", "color": "#ff7b54",
+   "desc": "Cấu trúc câu, 是 / 有 / 在, phủ định 不 / 没, câu hỏi 吗 / 什么 và lượng từ.",
+   "lessons": [
+    {
+     "id": "l5-1", "title": "Cấu trúc câu cơ bản", "icon": "🧱",
+     "summary": "S + V + O, tính từ làm vị ngữ với 很, định ngữ với 的.",
+     "goals": ["Đặt câu S + V + O", "Dùng 很 + tính từ (không dùng 是)", "Đặt định ngữ trước danh từ với 的"],
+     "blocks": [
+      {"h": "Ba quy tắc vàng", "p": "1) <b>S + V + O</b> như tiếng Việt.<br>2) <b>S + 很 + tính từ</b>: 我很忙, không nói 我是忙.<br>3) <b>Định ngữ + 的 + danh từ</b>: 我的书 (sách của tôi)."}
+     ],
+     "vocab": ["hen", "de", "ye", "dou"],
+     "sentences": [
+      {"zh": "我很忙。", "py": "Wǒ hěn máng.", "vi": "Tôi rất bận."},
+      {"zh": "这是妈妈的手机。", "py": "Zhè shì māma de shǒujī.", "vi": "Đây là điện thoại của mẹ."}
+     ],
+     "grammar": ["g-svo", "g-hen", "g-de", "g-ye-dou", "g-time-place"]
+    },
+    {
+     "id": "l5-2", "title": "是, 有, 在", "icon": "🔑",
+     "summary": "Ba động từ quan trọng nhất: là, có, ở.",
+     "goals": ["Dùng 是 để nói A là B", "Dùng 有 để nói sở hữu / tồn tại", "Dùng 在 để nói vị trí và hành động đang diễn ra"],
+     "blocks": [
+      {"h": "So sánh nhanh", "p": "<b>是</b>: 我是学生 (Tôi là học sinh)<br><b>有</b>: 我有哥哥 (Tôi có anh trai) — 学校后面有超市 (Sau trường có siêu thị)<br><b>在</b>: 我在家 (Tôi ở nhà) — 我在吃饭 (Tôi đang ăn cơm)"}
+     ],
+     "vocab": ["shi", "you", "zai"],
+     "sentences": [
+      {"zh": "超市在学校后面。", "py": "Chāoshì zài xuéxiào hòumiàn.", "vi": "Siêu thị ở phía sau trường học."},
+      {"zh": "学校后面有一个超市。", "py": "Xuéxiào hòumiàn yǒu yí ge chāoshì.", "vi": "Phía sau trường học có một siêu thị."}
+     ],
+     "grammar": ["g-shi", "g-you", "g-zai"]
+    },
+    {
+     "id": "l5-3", "title": "Phủ định với 不 và 没", "icon": "🚫",
+     "summary": "Khi nào dùng 不, khi nào dùng 没 (没有).",
+     "goals": ["Dùng 不 cho hiện tại, tương lai, thói quen, tính từ", "Dùng 没 cho 有 và việc chưa / đã không xảy ra", "Đọc đúng biến điệu bú"],
+     "blocks": [
+      {"h": "Quy tắc", "p": "<b>不</b>: 我不喝酒 (Tôi không uống rượu — thói quen), 明天我不去 (Mai tôi không đi), 不贵 (không đắt).<br><b>没</b>: 我没有钱 (Tôi không có tiền), 我昨天没去 (Hôm qua tôi đã không đi).<br>⚠️ Không bao giờ nói <s>不有</s>."}
+     ],
+     "vocab": ["bu", "mei"],
+     "sentences": [
+      {"zh": "我昨天没去学校。", "py": "Wǒ zuótiān méi qù xuéxiào.", "vi": "Hôm qua tôi đã không đến trường."},
+      {"zh": "明天我不去学校。", "py": "Míngtiān wǒ bú qù xuéxiào.", "vi": "Ngày mai tôi không đến trường."}
+     ],
+     "grammar": ["g-bu", "g-mei"]
+    },
+    {
+     "id": "l5-4", "title": "Câu hỏi với 吗 và 什么", "icon": "🤔",
+     "summary": "Câu hỏi có/không và câu hỏi có từ để hỏi (什么、谁、哪儿、几).",
+     "goals": ["Phân biệt câu hỏi 吗 và câu hỏi có từ để hỏi", "Đặt từ để hỏi đúng vị trí", "Không dùng 吗 cùng từ để hỏi"],
+     "blocks": [
+      {"h": "Từ để hỏi giữ nguyên vị trí", "p": "Đặt từ để hỏi vào <b>đúng chỗ của thông tin cần hỏi</b>, giống tiếng Việt:<br>他是<b>谁</b>？(Anh ấy là <b>ai</b>?) — 你去<b>哪儿</b>？(Bạn đi <b>đâu</b>?) — 你喝<b>什么</b>？(Bạn uống <b>gì</b>?)"},
+      {"h": "Không dùng chung với 吗", "p": "❌ 你叫什么名字吗？ ✅ 你叫什么名字？"}
+     ],
+     "vocab": ["ma", "shenme", "shei", "nar", "ji", "zenme", "weishenme", "na3"],
+     "sentences": [
+      {"zh": "你叫什么名字？", "py": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?"},
+      {"zh": "这是谁的书？", "py": "Zhè shì shéi de shū?", "vi": "Đây là sách của ai?"}
+     ],
+     "grammar": ["g-ma", "g-shenme", "g-ne"]
+    },
+    {
+     "id": "l5-5", "title": "Lượng từ cơ bản", "icon": "📏",
+     "summary": "个、本、杯、口、张、件 — giống “cái, quyển, cốc, tờ” trong tiếng Việt.",
+     "goals": ["Dùng Số + Lượng từ + Danh từ", "Chọn lượng từ phù hợp", "Dùng 这 / 那 + lượng từ"],
+     "blocks": [
+      {"h": "Người Việt có lợi thế", "p": "Tiếng Việt cũng có loại từ: <i>một <b>quyển</b> sách, hai <b>cốc</b> trà</i>. Tiếng Trung tương tự: 一<b>本</b>书, 两<b>杯</b>茶."},
+      {"h": "Bảng lượng từ", "p": "<b>个</b> — chung nhất (người, đồ vật): 一个人<br><b>本</b> — sách, vở: 一本书<br><b>杯</b> — cốc, ly: 一杯水<br><b>口</b> — người trong gia đình: 四口人<br><b>张</b> — vật phẳng: 一张票, 一张桌子<br><b>件</b> — áo, quần áo, sự việc: 一件衣服"}
+     ],
+     "vocab": ["ge", "ben", "bei", "kou", "zhang", "jian", "liang"],
+     "sentences": [
+      {"zh": "这本书是我的。", "py": "Zhè běn shū shì wǒ de.", "vi": "Quyển sách này là của tôi."},
+      {"zh": "我要两张票。", "py": "Wǒ yào liǎng zhāng piào.", "vi": "Tôi muốn hai tấm vé."}
+     ],
+     "grammar": ["g-measure"]
+    }
+   ]
+  }
+ ]
+}

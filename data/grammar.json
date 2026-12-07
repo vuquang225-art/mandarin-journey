@@ -1,0 +1,142 @@
+{
+ "points": [
+  {
+   "id": "g-svo", "title": "Trật tự câu: Chủ ngữ + Động từ + Tân ngữ", "pattern": "S + V + O",
+   "explain": "Giống tiếng Việt, câu cơ bản theo thứ tự Chủ ngữ – Động từ – Tân ngữ. Động từ không chia theo ngôi hay thì.",
+   "examples": [
+    {"zh": "我喝茶。", "py": "Wǒ hē chá.", "vi": "Tôi uống trà."},
+    {"zh": "他学习中文。", "py": "Tā xuéxí Zhōngwén.", "vi": "Anh ấy học tiếng Trung."},
+    {"zh": "妈妈买水果。", "py": "Māma mǎi shuǐguǒ.", "vi": "Mẹ mua trái cây."}
+   ],
+   "mistakes": []
+  },
+  {
+   "id": "g-hen", "title": "Tính từ làm vị ngữ với 很", "pattern": "S + 很 + Tính từ",
+   "explain": "Khi tính từ làm vị ngữ, KHÔNG dùng 是. Thường thêm 很 phía trước; 很 ở đây nhiều khi chỉ giúp câu tự nhiên, không nhất thiết mang nghĩa “rất” mạnh.",
+   "examples": [
+    {"zh": "我很忙。", "py": "Wǒ hěn máng.", "vi": "Tôi (rất) bận."},
+    {"zh": "今天很冷。", "py": "Jīntiān hěn lěng.", "vi": "Hôm nay (rất) lạnh."},
+    {"zh": "这个苹果很大。", "py": "Zhège píngguǒ hěn dà.", "vi": "Quả táo này (rất) to."}
+   ],
+   "mistakes": [{"wrong": "我是忙。", "right": "我很忙。", "why": "Không dùng 是 trước tính từ."}]
+  },
+  {
+   "id": "g-de", "title": "Trợ từ 的 — sở hữu và định ngữ", "pattern": "Định ngữ + 的 + Danh từ",
+   "explain": "Phần bổ nghĩa đứng TRƯỚC danh từ, ngược với tiếng Việt. 我的书 = sách của tôi. Với người thân và nơi thân thuộc thường bỏ 的: 我妈妈, 我家.",
+   "examples": [
+    {"zh": "这是我的书。", "py": "Zhè shì wǒ de shū.", "vi": "Đây là sách của tôi."},
+    {"zh": "老师的手机很贵。", "py": "Lǎoshī de shǒujī hěn guì.", "vi": "Điện thoại của thầy giáo rất đắt."},
+    {"zh": "我妈妈是医生。", "py": "Wǒ māma shì yīshēng.", "vi": "Mẹ tôi là bác sĩ."}
+   ],
+   "mistakes": [{"wrong": "书的我", "right": "我的书", "why": "Người sở hữu đứng trước, vật đứng sau."}]
+  },
+  {
+   "id": "g-time-place", "title": "Thời gian và nơi chốn đứng trước động từ", "pattern": "S + Thời gian + 在 + Nơi chốn + V + O",
+   "explain": "Khác tiếng Việt, cụm chỉ thời gian và nơi chốn (在 + nơi) đặt TRƯỚC động từ. Thời gian có thể đứng đầu câu.",
+   "examples": [
+    {"zh": "我在医院工作。", "py": "Wǒ zài yīyuàn gōngzuò.", "vi": "Tôi làm việc ở bệnh viện."},
+    {"zh": "我明天去北京。", "py": "Wǒ míngtiān qù Běijīng.", "vi": "Ngày mai tôi đi Bắc Kinh."},
+    {"zh": "他晚上在家看电视。", "py": "Tā wǎnshang zài jiā kàn diànshì.", "vi": "Buổi tối anh ấy xem tivi ở nhà."}
+   ],
+   "mistakes": [{"wrong": "我工作在医院。", "right": "我在医院工作。", "why": "Cụm 在 + nơi chốn đứng trước động từ."}]
+  },
+  {
+   "id": "g-shi", "title": "Động từ 是 — “là”", "pattern": "A + 是 + B　|　A + 不是 + B",
+   "explain": "Dùng 是 để nối hai danh từ / đại từ: A là B. Phủ định dùng 不是 (đọc bú shì).",
+   "examples": [
+    {"zh": "我是越南人。", "py": "Wǒ shì Yuènán rén.", "vi": "Tôi là người Việt Nam."},
+    {"zh": "他不是老师。", "py": "Tā bú shì lǎoshī.", "vi": "Anh ấy không phải là giáo viên."},
+    {"zh": "这是什么？", "py": "Zhè shì shénme?", "vi": "Đây là cái gì?"}
+   ],
+   "mistakes": []
+  },
+  {
+   "id": "g-you", "title": "Động từ 有 — “có”", "pattern": "S + 有 + O　|　Nơi chốn + 有 + Vật",
+   "explain": "有 diễn tả sở hữu (tôi có…) hoặc tồn tại (ở đâu đó có…). Phủ định LUÔN là 没有, không bao giờ là 不有.",
+   "examples": [
+    {"zh": "我有一个妹妹。", "py": "Wǒ yǒu yí ge mèimei.", "vi": "Tôi có một em gái."},
+    {"zh": "我没有钱。", "py": "Wǒ méiyǒu qián.", "vi": "Tôi không có tiền."},
+    {"zh": "学校后面有一个超市。", "py": "Xuéxiào hòumiàn yǒu yí ge chāoshì.", "vi": "Phía sau trường có một siêu thị."}
+   ],
+   "mistakes": [{"wrong": "我不有钱。", "right": "我没有钱。", "why": "Phủ định của 有 là 没有."}]
+  },
+  {
+   "id": "g-zai", "title": "在 — “ở” và “đang”", "pattern": "S + 在 + Nơi chốn　|　S + 在 + V (đang)",
+   "explain": "在 có ba cách dùng: động từ “ở” (我在家), giới từ chỉ nơi xảy ra hành động (我在学校学习), và phó từ “đang” (我在吃饭).",
+   "examples": [
+    {"zh": "我在家。", "py": "Wǒ zài jiā.", "vi": "Tôi ở nhà."},
+    {"zh": "我在学校学习。", "py": "Wǒ zài xuéxiào xuéxí.", "vi": "Tôi học ở trường."},
+    {"zh": "妈妈在做饭。", "py": "Māma zài zuòfàn.", "vi": "Mẹ đang nấu cơm."}
+   ],
+   "mistakes": [{"wrong": "我是在家。(khi chỉ muốn nói 'tôi ở nhà')", "right": "我在家。", "why": "在 đã là động từ “ở”, không cần 是."}]
+  },
+  {
+   "id": "g-bu", "title": "Phủ định với 不", "pattern": "S + 不 + V / Tính từ",
+   "explain": "不 phủ định hiện tại, tương lai, thói quen, ý muốn và tính từ. Trước thanh 4, 不 đọc thành bú.",
+   "examples": [
+    {"zh": "我不喝咖啡。", "py": "Wǒ bù hē kāfēi.", "vi": "Tôi không uống cà phê."},
+    {"zh": "明天我不去。", "py": "Míngtiān wǒ bú qù.", "vi": "Ngày mai tôi không đi."},
+    {"zh": "这个不贵。", "py": "Zhège bú guì.", "vi": "Cái này không đắt."}
+   ],
+   "mistakes": [{"wrong": "我昨天不去学校。(ý: hôm qua đã không đi)", "right": "我昨天没去学校。", "why": "Việc đã không xảy ra trong quá khứ dùng 没."}]
+  },
+  {
+   "id": "g-mei", "title": "Phủ định với 没 (没有)", "pattern": "S + 没(有) + O　|　S + 没 + V",
+   "explain": "没 phủ định 有 (không có) và phủ định hành động đã không / chưa xảy ra.",
+   "examples": [
+    {"zh": "我没有哥哥。", "py": "Wǒ méiyǒu gēge.", "vi": "Tôi không có anh trai."},
+    {"zh": "我昨天没去学校。", "py": "Wǒ zuótiān méi qù xuéxiào.", "vi": "Hôm qua tôi đã không đến trường."},
+    {"zh": "他还没吃饭。", "py": "Tā hái méi chīfàn.", "vi": "Anh ấy vẫn chưa ăn cơm."}
+   ],
+   "mistakes": []
+  },
+  {
+   "id": "g-ma", "title": "Câu hỏi có / không với 吗", "pattern": "Câu trần thuật + 吗？",
+   "explain": "Thêm 吗 vào cuối câu trần thuật để biến nó thành câu hỏi có/không. Trả lời bằng cách lặp lại động từ (hoặc 不 + động từ).",
+   "examples": [
+    {"zh": "你是学生吗？", "py": "Nǐ shì xuésheng ma?", "vi": "Bạn là học sinh phải không?"},
+    {"zh": "你喝茶吗？", "py": "Nǐ hē chá ma?", "vi": "Bạn uống trà không?"},
+    {"zh": "你有手机吗？", "py": "Nǐ yǒu shǒujī ma?", "vi": "Bạn có điện thoại không?"}
+   ],
+   "mistakes": []
+  },
+  {
+   "id": "g-shenme", "title": "Từ để hỏi: 什么、谁、哪儿、几", "pattern": "Đặt từ để hỏi vào vị trí của thông tin cần hỏi",
+   "explain": "Không đảo trật tự câu. Câu đã có từ để hỏi thì KHÔNG thêm 吗.",
+   "examples": [
+    {"zh": "你叫什么名字？", "py": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?"},
+    {"zh": "他是谁？", "py": "Tā shì shéi?", "vi": "Anh ấy là ai?"},
+    {"zh": "你去哪儿？", "py": "Nǐ qù nǎr?", "vi": "Bạn đi đâu?"}
+   ],
+   "mistakes": [{"wrong": "你叫什么名字吗？", "right": "你叫什么名字？", "why": "Câu có từ để hỏi không dùng 吗."}, {"wrong": "什么你喝？", "right": "你喝什么？", "why": "Từ để hỏi giữ đúng vị trí tân ngữ."}]
+  },
+  {
+   "id": "g-ne", "title": "Hỏi lại với 呢", "pattern": "Danh từ / Đại từ + 呢？",
+   "explain": "Dùng 呢 để hỏi lại cùng một vấn đề với người khác: “còn … thì sao?”.",
+   "examples": [
+    {"zh": "我很好，你呢？", "py": "Wǒ hěn hǎo, nǐ ne?", "vi": "Tôi khỏe, còn bạn?"},
+    {"zh": "我是越南人，你呢？", "py": "Wǒ shì Yuènán rén, nǐ ne?", "vi": "Tôi là người Việt Nam, còn bạn?"}
+   ],
+   "mistakes": []
+  },
+  {
+   "id": "g-ye-dou", "title": "也 và 都 đứng trước động từ", "pattern": "S + 也 / 都 + V",
+   "explain": "也 (cũng) và 都 (đều) luôn đứng sau chủ ngữ, trước động từ. Khi dùng cả hai: 也都.",
+   "examples": [
+    {"zh": "我也是学生。", "py": "Wǒ yě shì xuésheng.", "vi": "Tôi cũng là học sinh."},
+    {"zh": "我们都喜欢中国菜。", "py": "Wǒmen dōu xǐhuan Zhōngguó cài.", "vi": "Chúng tôi đều thích món ăn Trung Quốc."}
+   ],
+   "mistakes": [{"wrong": "我是也学生。", "right": "我也是学生。", "why": "也 đứng trước động từ 是."}]
+  },
+  {
+   "id": "g-measure", "title": "Lượng từ", "pattern": "Số / 这 / 那 + Lượng từ + Danh từ",
+   "explain": "Giữa số đếm (hoặc 这, 那) và danh từ phải có lượng từ, giống “cái, con, quyển” trong tiếng Việt. Trước lượng từ, số 2 dùng 两.",
+   "examples": [
+    {"zh": "一个人", "py": "yí ge rén", "vi": "một người"},
+    {"zh": "两本书", "py": "liǎng běn shū", "vi": "hai quyển sách"},
+    {"zh": "这件衣服很漂亮。", "py": "Zhè jiàn yīfu hěn piàoliang.", "vi": "Chiếc áo này rất đẹp."}
+   ],
+   "mistakes": [{"wrong": "二个人", "right": "两个人", "why": "Trước lượng từ dùng 两."}, {"wrong": "三书", "right": "三本书", "why": "Cần lượng từ giữa số và danh từ."}]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "groups": [
+  {"id": "pict", "name": "Chữ tượng hình", "desc": "Vẽ lại hình dáng sự vật."},
+  {"id": "ind", "name": "Chữ chỉ sự", "desc": "Dùng nét, ký hiệu để biểu thị ý trừu tượng."},
+  {"id": "comp", "name": "Chữ hội ý", "desc": "Ghép hai hay nhiều chữ để tạo ý mới."}
+ ],
+ "characters": [
+  {"char": "人", "py": "rén", "hv": "nhân", "vi": "người", "strokes": 2, "group": "pict", "story": "Hình một người đang bước đi nhìn nghiêng: hai chân dang ra.", "words": ["ren", "dajia", "nanren"]},
+  {"char": "口", "py": "kǒu", "hv": "khẩu", "vi": "miệng", "strokes": 3, "group": "pict", "story": "Hình cái miệng đang mở. Là bộ thủ của 吃 (ăn), 喝 (uống), 吗, 叫.", "words": ["kou"]},
+  {"char": "日", "py": "rì", "hv": "nhật", "vi": "mặt trời; ngày", "strokes": 4, "group": "pict", "story": "Xưa vẽ là hình tròn có chấm ở giữa — mặt trời; sau viết thành hình chữ nhật.", "words": []},
+  {"char": "月", "py": "yuè", "hv": "nguyệt", "vi": "mặt trăng; tháng", "strokes": 4, "group": "pict", "story": "Hình vầng trăng khuyết.", "words": ["yue"]},
+  {"char": "木", "py": "mù", "hv": "mộc", "vi": "cây, gỗ", "strokes": 4, "group": "pict", "story": "Hình cái cây: nét ngang là cành, nét sổ là thân, hai nét dưới là rễ.", "words": []},
+  {"char": "水", "py": "shuǐ", "hv": "thủy", "vi": "nước", "strokes": 4, "group": "pict", "story": "Hình dòng nước chảy ở giữa với các giọt nước bắn hai bên.", "words": ["shui", "shuiguo"]},
+  {"char": "火", "py": "huǒ", "hv": "hỏa", "vi": "lửa", "strokes": 4, "group": "pict", "story": "Hình ngọn lửa bốc lên với tia lửa hai bên.", "words": ["huochezhan"]},
+  {"char": "山", "py": "shān", "hv": "sơn", "vi": "núi", "strokes": 3, "group": "pict", "story": "Hình ba ngọn núi nhô lên.", "words": []},
+  {"char": "女", "py": "nǚ", "hv": "nữ", "vi": "phụ nữ", "strokes": 3, "group": "pict", "story": "Hình người phụ nữ đang quỳ, hai tay đặt trước ngực. Là bộ thủ của 她、妈、姐、妹、好.", "words": ["nvren", "nver"]},
+  {"char": "子", "py": "zǐ", "hv": "tử", "vi": "con, đứa trẻ", "strokes": 3, "group": "pict", "story": "Hình em bé quấn tã, hai tay giơ ra.", "words": ["erzi", "haizi"]},
+  {"char": "门", "py": "mén", "hv": "môn", "vi": "cửa", "strokes": 3, "group": "pict", "story": "Giản thể của 門 — hình hai cánh cửa.", "words": []},
+  {"char": "马", "py": "mǎ", "hv": "mã", "vi": "ngựa", "strokes": 3, "group": "pict", "story": "Giản thể của 馬 — hình con ngựa có bờm và bốn chân. Là phần âm của 妈 và 吗.", "words": []},
+  {"char": "鱼", "py": "yú", "hv": "ngư", "vi": "cá", "strokes": 8, "group": "pict", "story": "Hình con cá: đầu ở trên, thân có vảy ở giữa, đuôi ở dưới.", "words": ["yu"]},
+  {"char": "雨", "py": "yǔ", "hv": "vũ", "vi": "mưa", "strokes": 8, "group": "pict", "story": "Hình bầu trời với những giọt mưa rơi xuống.", "words": []},
+  {"char": "田", "py": "tián", "hv": "điền", "vi": "ruộng", "strokes": 5, "group": "pict", "story": "Hình thửa ruộng được chia thành bốn ô.", "words": []},
+  {"char": "目", "py": "mù", "hv": "mục", "vi": "mắt", "strokes": 5, "group": "pict", "story": "Hình con mắt dựng đứng.", "words": []},
+  {"char": "手", "py": "shǒu", "hv": "thủ", "vi": "tay", "strokes": 4, "group": "pict", "story": "Hình bàn tay với các ngón.", "words": ["shouji"]},
+  {"char": "心", "py": "xīn", "hv": "tâm", "vi": "tim, lòng", "strokes": 4, "group": "pict", "story": "Hình trái tim.", "words": []},
+  {"char": "一", "py": "yī", "hv": "nhất", "vi": "một", "strokes": 1, "group": "ind", "story": "Một nét ngang = số một.", "words": ["yi"]},
+  {"char": "二", "py": "èr", "hv": "nhị", "vi": "hai", "strokes": 2, "group": "ind", "story": "Hai nét ngang = số hai.", "words": ["er"]},
+  {"char": "三", "py": "sān", "hv": "tam", "vi": "ba", "strokes": 3, "group": "ind", "story": "Ba nét ngang = số ba.", "words": ["san"]},
+  {"char": "上", "py": "shàng", "hv": "thượng", "vi": "trên", "strokes": 3, "group": "ind", "story": "Nét chỉ hướng nằm phía trên đường ngang — ở trên.", "words": ["shangwu"]},
+  {"char": "下", "py": "xià", "hv": "hạ", "vi": "dưới", "strokes": 3, "group": "ind", "story": "Nét chỉ hướng nằm phía dưới đường ngang — ở dưới.", "words": ["xiawu"]},
+  {"char": "中", "py": "zhōng", "hv": "trung", "vi": "giữa", "strokes": 4, "group": "ind", "story": "Một nét sổ xuyên qua chính giữa khung — ở giữa. 中国 = “nước ở giữa”.", "words": ["zhongguo", "zhongwen"]},
+  {"char": "大", "py": "dà", "hv": "đại", "vi": "to, lớn", "strokes": 3, "group": "pict", "story": "Hình người dang rộng hai tay hai chân — to lớn.", "words": ["da", "dajia"]},
+  {"char": "小", "py": "xiǎo", "hv": "tiểu", "vi": "nhỏ", "strokes": 3, "group": "ind", "story": "Ba chấm nhỏ — những hạt nhỏ li ti.", "words": ["xiao"]},
+  {"char": "好", "py": "hǎo", "hv": "hảo", "vi": "tốt, hay", "strokes": 6, "group": "comp", "story": "女 (phụ nữ) + 子 (con): người mẹ bên con — điều tốt đẹp. (Cách ghi nhớ phổ biến.)", "words": ["hao3", "nihao", "haochi"]},
+  {"char": "明", "py": "míng", "hv": "minh", "vi": "sáng", "strokes": 8, "group": "comp", "story": "日 (mặt trời) + 月 (mặt trăng) — sáng sủa.", "words": ["mingtian"]},
+  {"char": "休", "py": "xiū", "hv": "hưu", "vi": "nghỉ ngơi", "strokes": 6, "group": "comp", "story": "亻(người) tựa vào 木 (cây) — nghỉ ngơi.", "words": []},
+  {"char": "林", "py": "lín", "hv": "lâm", "vi": "rừng", "strokes": 8, "group": "comp", "story": "Hai cây 木 đứng cạnh nhau — rừng cây.", "words": []},
+  {"char": "森", "py": "sēn", "hv": "sâm", "vi": "rừng rậm", "strokes": 12, "group": "comp", "story": "Ba cây 木 — rừng rậm rạp.", "words": []},
+  {"char": "男", "py": "nán", "hv": "nam", "vi": "đàn ông, nam", "strokes": 7, "group": "comp", "story": "田 (ruộng) + 力 (sức lực) — người dùng sức làm ruộng.", "words": ["nanren"]},
+  {"char": "家", "py": "jiā", "hv": "gia", "vi": "nhà", "strokes": 10, "group": "comp", "story": "宀 (mái nhà) + 豕 (con lợn) — nhà có nuôi lợn là một gia đình.", "words": ["jia", "dajia"]},
+  {"char": "学", "py": "xué", "hv": "học", "vi": "học", "strokes": 8, "group": "comp", "story": "Giản thể của 學: phía dưới là 子 (đứa trẻ) dưới mái nhà — trẻ em đi học.", "words": ["xuexi", "xuesheng", "xuexiao", "tongxue"]}
+ ]
+}

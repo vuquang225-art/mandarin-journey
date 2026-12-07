@@ -1,0 +1,199 @@
+{
+ "dialogues": [
+  {
+   "id": "d01", "title": "Chào buổi sáng ở trường", "icon": "🏫", "level": 2,
+   "scene": "Buổi sáng, Minh gặp cô giáo ở cổng trường.",
+   "speakers": {"A": {"name": "明", "vi": "Minh (học sinh)", "voice": "male"}, "B": {"name": "老师", "vi": "Cô giáo", "voice": "female"}},
+   "lines": [
+    {"s": "A", "zh": "老师，早上好！", "py": "Lǎoshī, zǎoshang hǎo!", "vi": "Em chào cô buổi sáng ạ!"},
+    {"s": "B", "zh": "早上好！你好吗？", "py": "Zǎoshang hǎo! Nǐ hǎo ma?", "vi": "Chào em! Em khỏe không?"},
+    {"s": "A", "zh": "我很好，谢谢。您呢？", "py": "Wǒ hěn hǎo, xièxie. Nín ne?", "vi": "Em khỏe, cảm ơn cô. Còn cô ạ?"},
+    {"s": "B", "zh": "我也很好。", "py": "Wǒ yě hěn hǎo.", "vi": "Cô cũng khỏe."},
+    {"s": "A", "zh": "老师再见！", "py": "Lǎoshī zàijiàn!", "vi": "Em chào cô ạ!"},
+    {"s": "B", "zh": "再见！明天见！", "py": "Zàijiàn! Míngtiān jiàn!", "vi": "Tạm biệt! Hẹn gặp em ngày mai!"}
+   ],
+   "vocab": ["laoshi", "zaoshanghao", "nihao", "xiexie", "nin", "ne", "ye", "zaijian", "mingtianjian"]
+  },
+  {
+   "id": "d02", "title": "Xin lỗi và cảm ơn", "icon": "🙏", "level": 2,
+   "scene": "Lan vô tình va vào một bạn trong thư viện và làm rơi sách.",
+   "speakers": {"A": {"name": "兰", "vi": "Lan", "voice": "female"}, "B": {"name": "大卫", "vi": "David", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "哎呀，对不起！", "py": "Āiyā, duìbuqǐ!", "vi": "Ối, xin lỗi!"},
+    {"s": "B", "zh": "没关系。", "py": "Méi guānxi.", "vi": "Không sao đâu."},
+    {"s": "A", "zh": "这是你的书吗？", "py": "Zhè shì nǐ de shū ma?", "vi": "Đây là sách của bạn phải không?"},
+    {"s": "B", "zh": "是我的。谢谢你！", "py": "Shì wǒ de. Xièxie nǐ!", "vi": "Là của mình. Cảm ơn bạn!"},
+    {"s": "A", "zh": "不客气。", "py": "Bú kèqi.", "vi": "Không có gì."}
+   ],
+   "vocab": ["duibuqi", "meiguanxi", "zhe", "shu", "xiexie", "bukeqi"]
+  },
+  {
+   "id": "d03", "title": "Làm quen bạn mới", "icon": "🤝", "level": 4,
+   "scene": "Minh làm quen với chị Vương Lệ tại một câu lạc bộ tiếng Trung.",
+   "speakers": {"A": {"name": "阮明", "vi": "Nguyễn Minh", "voice": "male"}, "B": {"name": "王丽", "vi": "Vương Lệ", "voice": "female"}},
+   "lines": [
+    {"s": "A", "zh": "你好！我叫阮明，我是越南人。", "py": "Nǐ hǎo! Wǒ jiào Ruǎn Míng, wǒ shì Yuènán rén.", "vi": "Xin chào! Tôi tên là Nguyễn Minh, tôi là người Việt Nam."},
+    {"s": "B", "zh": "你好！我叫王丽，我是中国人。", "py": "Nǐ hǎo! Wǒ jiào Wáng Lì, wǒ shì Zhōngguó rén.", "vi": "Chào bạn! Tôi tên là Vương Lệ, tôi là người Trung Quốc."},
+    {"s": "A", "zh": "认识你很高兴。你是学生吗？", "py": "Rènshi nǐ hěn gāoxìng. Nǐ shì xuésheng ma?", "vi": "Rất vui được làm quen với chị. Chị là sinh viên à?"},
+    {"s": "B", "zh": "不是，我是老师。你呢？", "py": "Bú shì, wǒ shì lǎoshī. Nǐ ne?", "vi": "Không, tôi là giáo viên. Còn bạn?"},
+    {"s": "A", "zh": "我是学生，我在学习中文。", "py": "Wǒ shì xuésheng, wǒ zài xuéxí Zhōngwén.", "vi": "Tôi là sinh viên, tôi đang học tiếng Trung."},
+    {"s": "B", "zh": "你的中文很好！", "py": "Nǐ de Zhōngwén hěn hǎo!", "vi": "Tiếng Trung của bạn giỏi quá!"},
+    {"s": "A", "zh": "哪里哪里，谢谢！", "py": "Nǎli nǎli, xièxie!", "vi": "Đâu có, cảm ơn chị!"}
+   ],
+   "vocab": ["jiao", "yuenan", "zhongguo", "renshi", "gaoxing", "xuesheng", "laoshi", "xuexi", "zhongwen"]
+  },
+  {
+   "id": "d04", "title": "Gia đình bạn có mấy người?", "icon": "👨‍👩‍👧", "level": 3,
+   "scene": "Hai người bạn trò chuyện về gia đình.",
+   "speakers": {"A": {"name": "李华", "vi": "Lý Hoa", "voice": "female"}, "B": {"name": "阮明", "vi": "Nguyễn Minh", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "你家有几口人？", "py": "Nǐ jiā yǒu jǐ kǒu rén?", "vi": "Nhà bạn có mấy người?"},
+    {"s": "B", "zh": "我家有四口人：爸爸、妈妈、姐姐和我。", "py": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ.", "vi": "Nhà tôi có bốn người: bố, mẹ, chị gái và tôi."},
+    {"s": "A", "zh": "你爸爸做什么工作？", "py": "Nǐ bàba zuò shénme gōngzuò?", "vi": "Bố bạn làm nghề gì?"},
+    {"s": "B", "zh": "我爸爸是医生，妈妈是老师。", "py": "Wǒ bàba shì yīshēng, māma shì lǎoshī.", "vi": "Bố tôi là bác sĩ, mẹ là giáo viên."},
+    {"s": "A", "zh": "你姐姐呢？", "py": "Nǐ jiějie ne?", "vi": "Còn chị gái bạn?"},
+    {"s": "B", "zh": "她是工程师。你有哥哥吗？", "py": "Tā shì gōngchéngshī. Nǐ yǒu gēge ma?", "vi": "Chị ấy là kỹ sư. Bạn có anh trai không?"},
+    {"s": "A", "zh": "我没有哥哥，我有一个弟弟。", "py": "Wǒ méiyǒu gēge, wǒ yǒu yí ge dìdi.", "vi": "Tôi không có anh trai, tôi có một em trai."}
+   ],
+   "vocab": ["jia", "ji", "kou", "baba", "mama", "jiejie", "yisheng", "gongchengshi", "gege", "didi", "mei"]
+  },
+  {
+   "id": "d05", "title": "Gọi món ở nhà hàng", "icon": "🍜", "level": 4,
+   "scene": "Hai người bạn vào một quán mì.",
+   "speakers": {"A": {"name": "阮明", "vi": "Nguyễn Minh", "voice": "male"}, "B": {"name": "兰", "vi": "Lan", "voice": "female"}, "C": {"name": "服务员", "vi": "Phục vụ", "voice": "female"}},
+   "lines": [
+    {"s": "C", "zh": "欢迎光临！请坐。你们吃什么？", "py": "Huānyíng guānglín! Qǐng zuò. Nǐmen chī shénme?", "vi": "Hoan nghênh quý khách! Mời ngồi. Các bạn ăn gì ạ?"},
+    {"s": "A", "zh": "我要一碗面条和一个鸡蛋。", "py": "Wǒ yào yì wǎn miàntiáo hé yí ge jīdàn.", "vi": "Tôi muốn một bát mì và một quả trứng."},
+    {"s": "B", "zh": "我要饺子。", "py": "Wǒ yào jiǎozi.", "vi": "Tôi lấy sủi cảo."},
+    {"s": "C", "zh": "你们喝什么？", "py": "Nǐmen hē shénme?", "vi": "Các bạn uống gì?"},
+    {"s": "A", "zh": "两杯茶，谢谢。", "py": "Liǎng bēi chá, xièxie.", "vi": "Hai cốc trà, cảm ơn."},
+    {"s": "B", "zh": "服务员，买单！", "py": "Fúwùyuán, mǎidān!", "vi": "Phục vụ ơi, tính tiền!"},
+    {"s": "C", "zh": "一共六十八块。", "py": "Yígòng liùshíbā kuài.", "vi": "Tổng cộng sáu mươi tám tệ."},
+    {"s": "A", "zh": "好的。很好吃！", "py": "Hǎo de. Hěn hǎochī!", "vi": "Vâng. Ngon lắm!"}
+   ],
+   "vocab": ["huanying", "qing", "chi", "yao", "miantiao", "jidan", "jiaozi", "he", "bei", "cha", "fuwuyuan", "kuai", "haochi"]
+  },
+  {
+   "id": "d06", "title": "Mua trái cây ở chợ", "icon": "🍎", "level": 4,
+   "scene": "Lan mua táo và chuối ở một sạp trái cây.",
+   "speakers": {"A": {"name": "兰", "vi": "Lan", "voice": "female"}, "B": {"name": "老板", "vi": "Chủ sạp", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "老板，苹果多少钱一斤？", "py": "Lǎobǎn, píngguǒ duōshao qián yì jīn?", "vi": "Anh ơi, táo bao nhiêu tiền một cân?"},
+    {"s": "B", "zh": "八块一斤。", "py": "Bā kuài yì jīn.", "vi": "Tám tệ một cân."},
+    {"s": "A", "zh": "太贵了！便宜一点儿吧。", "py": "Tài guì le! Piányi yìdiǎnr ba.", "vi": "Đắt quá! Bớt chút đi anh."},
+    {"s": "B", "zh": "七块吧。你要几斤？", "py": "Qī kuài ba. Nǐ yào jǐ jīn?", "vi": "Bảy tệ vậy. Em lấy mấy cân?"},
+    {"s": "A", "zh": "我要两斤。还有香蕉吗？", "py": "Wǒ yào liǎng jīn. Hái yǒu xiāngjiāo ma?", "vi": "Em lấy hai cân. Còn chuối không anh?"},
+    {"s": "B", "zh": "有，香蕉五块一斤。", "py": "Yǒu, xiāngjiāo wǔ kuài yì jīn.", "vi": "Có, chuối năm tệ một cân."},
+    {"s": "A", "zh": "好，再要一斤香蕉。一共多少钱？", "py": "Hǎo, zài yào yì jīn xiāngjiāo. Yígòng duōshao qián?", "vi": "Vâng, lấy thêm một cân chuối. Tổng cộng bao nhiêu tiền ạ?"},
+    {"s": "B", "zh": "一共十九块。", "py": "Yígòng shíjiǔ kuài.", "vi": "Tổng cộng mười chín tệ."}
+   ],
+   "vocab": ["pingguo", "duoshaoqian", "kuai", "gui", "pianyi", "yao", "liang", "xiangjiao", "you"]
+  },
+  {
+   "id": "d07", "title": "Hỏi đường", "icon": "🧭", "level": 4,
+   "scene": "Một du khách hỏi đường người đi bộ.",
+   "speakers": {"A": {"name": "游客", "vi": "Du khách", "voice": "female"}, "B": {"name": "路人", "vi": "Người qua đường", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "请问，银行在哪儿？", "py": "Qǐngwèn, yínháng zài nǎr?", "vi": "Xin hỏi, ngân hàng ở đâu ạ?"},
+    {"s": "B", "zh": "一直往前走，在超市右边。", "py": "Yìzhí wǎng qián zǒu, zài chāoshì yòubian.", "vi": "Cứ đi thẳng, ở bên phải siêu thị."},
+    {"s": "A", "zh": "远吗？", "py": "Yuǎn ma?", "vi": "Có xa không ạ?"},
+    {"s": "B", "zh": "不远，很近。走路五分钟。", "py": "Bù yuǎn, hěn jìn. Zǒulù wǔ fēnzhōng.", "vi": "Không xa, gần lắm. Đi bộ năm phút."},
+    {"s": "A", "zh": "洗手间呢？", "py": "Xǐshǒujiān ne?", "vi": "Còn nhà vệ sinh thì sao ạ?"},
+    {"s": "B", "zh": "洗手间在那儿，左边。", "py": "Xǐshǒujiān zài nàr, zuǒbian.", "vi": "Nhà vệ sinh ở đằng kia, bên trái."},
+    {"s": "A", "zh": "谢谢你！", "py": "Xièxie nǐ!", "vi": "Cảm ơn anh!"},
+    {"s": "B", "zh": "不客气。", "py": "Bú kèqi.", "vi": "Không có gì."}
+   ],
+   "vocab": ["qing", "yinhang", "nar", "chaoshi", "youbian", "yuan", "jin", "fenzhong", "xishoujian", "nar4", "zuobian"]
+  },
+  {
+   "id": "d08", "title": "Hẹn đi xem phim", "icon": "🎬", "level": 3,
+   "scene": "Hai bạn học hẹn nhau đi xem phim.",
+   "speakers": {"A": {"name": "李华", "vi": "Lý Hoa", "voice": "female"}, "B": {"name": "阮明", "vi": "Nguyễn Minh", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "明天你有时间吗？", "py": "Míngtiān nǐ yǒu shíjiān ma?", "vi": "Ngày mai bạn có thời gian không?"},
+    {"s": "B", "zh": "明天上午我有课，下午有时间。", "py": "Míngtiān shàngwǔ wǒ yǒu kè, xiàwǔ yǒu shíjiān.", "vi": "Sáng mai tôi có tiết học, buổi chiều thì rảnh."},
+    {"s": "A", "zh": "我们下午三点去看电影，好吗？", "py": "Wǒmen xiàwǔ sān diǎn qù kàn diànyǐng, hǎo ma?", "vi": "Ba giờ chiều chúng ta đi xem phim nhé?"},
+    {"s": "B", "zh": "好啊！在哪儿见？", "py": "Hǎo a! Zài nǎr jiàn?", "vi": "Được đấy! Gặp nhau ở đâu?"},
+    {"s": "A", "zh": "在学校前面见。", "py": "Zài xuéxiào qiánmiàn jiàn.", "vi": "Gặp nhau ở trước cổng trường."},
+    {"s": "B", "zh": "好，明天见！", "py": "Hǎo, míngtiān jiàn!", "vi": "Được, hẹn gặp ngày mai!"}
+   ],
+   "vocab": ["mingtian", "shangwu", "xiawu", "dian", "kan", "xuexiao", "qianmian", "mingtianjian"]
+  },
+  {
+   "id": "d09", "title": "Ở quán cà phê", "icon": "☕", "level": 3,
+   "scene": "Lan gọi đồ uống mang đi.",
+   "speakers": {"A": {"name": "兰", "vi": "Lan", "voice": "female"}, "B": {"name": "服务员", "vi": "Nhân viên", "voice": "male"}},
+   "lines": [
+    {"s": "B", "zh": "你好，你要喝什么？", "py": "Nǐ hǎo, nǐ yào hē shénme?", "vi": "Chào chị, chị muốn uống gì ạ?"},
+    {"s": "A", "zh": "我要一杯咖啡。有越南咖啡吗？", "py": "Wǒ yào yì bēi kāfēi. Yǒu Yuènán kāfēi ma?", "vi": "Cho tôi một cốc cà phê. Có cà phê Việt Nam không?"},
+    {"s": "B", "zh": "对不起，没有。有美式咖啡和拿铁。", "py": "Duìbuqǐ, méiyǒu. Yǒu měishì kāfēi hé nátiě.", "vi": "Xin lỗi, không có ạ. Có cà phê Americano và latte."},
+    {"s": "A", "zh": "我要一杯拿铁。多少钱？", "py": "Wǒ yào yì bēi nátiě. Duōshao qián?", "vi": "Cho tôi một cốc latte. Bao nhiêu tiền?"},
+    {"s": "B", "zh": "二十八块。在这儿喝吗？", "py": "Èrshíbā kuài. Zài zhèr hē ma?", "vi": "Hai mươi tám tệ. Chị uống ở đây ạ?"},
+    {"s": "A", "zh": "不，我带走。", "py": "Bù, wǒ dàizǒu.", "vi": "Không, tôi mang đi."},
+    {"s": "B", "zh": "好的，请等五分钟。", "py": "Hǎo de, qǐng děng wǔ fēnzhōng.", "vi": "Vâng, chị vui lòng đợi năm phút."}
+   ],
+   "vocab": ["yao", "he", "bei", "kafei", "yuenan", "duibuqi", "mei", "duoshaoqian", "zher", "fenzhong"]
+  },
+  {
+   "id": "d10", "title": "Đi taxi ra sân bay", "icon": "🚕", "level": 4,
+   "scene": "Minh bắt taxi ra sân bay và trò chuyện với tài xế.",
+   "speakers": {"A": {"name": "司机", "vi": "Tài xế", "voice": "male"}, "B": {"name": "阮明", "vi": "Nguyễn Minh", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "你好，去哪儿？", "py": "Nǐ hǎo, qù nǎr?", "vi": "Chào anh, đi đâu ạ?"},
+    {"s": "B", "zh": "师傅，我去机场。", "py": "Shīfu, wǒ qù jīchǎng.", "vi": "Bác tài, tôi ra sân bay."},
+    {"s": "A", "zh": "好的。你是哪国人？", "py": "Hǎo de. Nǐ shì nǎ guó rén?", "vi": "Được. Anh là người nước nào?"},
+    {"s": "B", "zh": "我是越南人。", "py": "Wǒ shì Yuènán rén.", "vi": "Tôi là người Việt Nam."},
+    {"s": "A", "zh": "你的中文说得很好！", "py": "Nǐ de Zhōngwén shuō de hěn hǎo!", "vi": "Anh nói tiếng Trung giỏi quá!"},
+    {"s": "B", "zh": "谢谢！去机场要多长时间？", "py": "Xièxie! Qù jīchǎng yào duō cháng shíjiān?", "vi": "Cảm ơn! Ra sân bay mất bao lâu ạ?"},
+    {"s": "A", "zh": "三十分钟左右。", "py": "Sānshí fēnzhōng zuǒyòu.", "vi": "Khoảng ba mươi phút."},
+    {"s": "B", "zh": "好的，谢谢师傅！", "py": "Hǎo de, xièxie shīfu!", "vi": "Vâng, cảm ơn bác tài!"}
+   ],
+   "vocab": ["qu", "nar", "jichang", "na3", "yuenan", "zhongwen", "shuo", "fenzhong", "xiexie"]
+  },
+  {
+   "id": "d11", "title": "Bạn làm nghề gì?", "icon": "💼", "level": 3,
+   "scene": "Hai người mới quen nói chuyện về công việc.",
+   "speakers": {"A": {"name": "王丽", "vi": "Vương Lệ", "voice": "female"}, "B": {"name": "陈先生", "vi": "Anh Trần", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "你做什么工作？", "py": "Nǐ zuò shénme gōngzuò?", "vi": "Anh làm nghề gì?"},
+    {"s": "B", "zh": "我是医生，在医院工作。你呢？", "py": "Wǒ shì yīshēng, zài yīyuàn gōngzuò. Nǐ ne?", "vi": "Tôi là bác sĩ, làm ở bệnh viện. Còn chị?"},
+    {"s": "A", "zh": "我是工程师。", "py": "Wǒ shì gōngchéngshī.", "vi": "Tôi là kỹ sư."},
+    {"s": "B", "zh": "你忙吗？", "py": "Nǐ máng ma?", "vi": "Chị có bận không?"},
+    {"s": "A", "zh": "很忙，每天都很累。", "py": "Hěn máng, měitiān dōu hěn lèi.", "vi": "Rất bận, ngày nào cũng mệt."},
+    {"s": "B", "zh": "我也是。我们周末一起喝咖啡吧！", "py": "Wǒ yě shì. Wǒmen zhōumò yìqǐ hē kāfēi ba!", "vi": "Tôi cũng vậy. Cuối tuần chúng ta cùng đi uống cà phê nhé!"},
+    {"s": "A", "zh": "好啊！", "py": "Hǎo a!", "vi": "Được đấy!"}
+   ],
+   "vocab": ["zuo_do", "gongzuo", "yisheng", "yiyuan", "gongchengshi", "mang", "lei", "dou", "ye", "kafei"]
+  },
+  {
+   "id": "d12", "title": "Mua quần áo", "icon": "👕", "level": 3,
+   "scene": "Lan mua áo ở một cửa hàng quần áo.",
+   "speakers": {"A": {"name": "兰", "vi": "Lan", "voice": "female"}, "B": {"name": "售货员", "vi": "Người bán hàng", "voice": "female"}},
+   "lines": [
+    {"s": "A", "zh": "你好，这件衣服多少钱？", "py": "Nǐ hǎo, zhè jiàn yīfu duōshao qián?", "vi": "Chào chị, chiếc áo này bao nhiêu tiền?"},
+    {"s": "B", "zh": "一百五十块。", "py": "Yìbǎi wǔshí kuài.", "vi": "Một trăm năm mươi tệ."},
+    {"s": "A", "zh": "有没有大一点儿的？", "py": "Yǒu méiyǒu dà yìdiǎnr de?", "vi": "Có cái nào to hơn một chút không?"},
+    {"s": "B", "zh": "有，你看这件。", "py": "Yǒu, nǐ kàn zhè jiàn.", "vi": "Có, em xem chiếc này."},
+    {"s": "A", "zh": "很漂亮！可以便宜一点儿吗？", "py": "Hěn piàoliang! Kěyǐ piányi yìdiǎnr ma?", "vi": "Đẹp quá! Có thể bớt một chút không?"},
+    {"s": "B", "zh": "一百三十块吧。", "py": "Yìbǎi sānshí kuài ba.", "vi": "Một trăm ba mươi tệ nhé."},
+    {"s": "A", "zh": "好，我买了。可以用手机付钱吗？", "py": "Hǎo, wǒ mǎi le. Kěyǐ yòng shǒujī fù qián ma?", "vi": "Được, em mua. Có thể trả tiền bằng điện thoại không?"},
+    {"s": "B", "zh": "可以。", "py": "Kěyǐ.", "vi": "Được em."}
+   ],
+   "vocab": ["jian", "yifu", "duoshaoqian", "bai", "kuai", "da", "kan", "piaoliang", "pianyi", "mai", "shouji", "qian"]
+  },
+  {
+   "id": "d13", "title": "Một ngày của bạn", "icon": "⏰", "level": 4,
+   "scene": "Hai đồng nghiệp kể về lịch sinh hoạt hằng ngày.",
+   "speakers": {"A": {"name": "李华", "vi": "Lý Hoa", "voice": "female"}, "B": {"name": "阮明", "vi": "Nguyễn Minh", "voice": "male"}},
+   "lines": [
+    {"s": "A", "zh": "你每天几点起床？", "py": "Nǐ měitiān jǐ diǎn qǐchuáng?", "vi": "Hằng ngày bạn dậy lúc mấy giờ?"},
+    {"s": "B", "zh": "我早上六点半起床。", "py": "Wǒ zǎoshang liù diǎn bàn qǐchuáng.", "vi": "Tôi dậy lúc sáu giờ rưỡi sáng."},
+    {"s": "A", "zh": "你怎么去公司？", "py": "Nǐ zěnme qù gōngsī?", "vi": "Bạn đến công ty bằng gì?"},
+    {"s": "B", "zh": "我坐公共汽车去。你呢？", "py": "Wǒ zuò gōnggòng qìchē qù. Nǐ ne?", "vi": "Tôi đi xe buýt. Còn bạn?"},
+    {"s": "A", "zh": "我开车去。你晚上做什么？", "py": "Wǒ kāichē qù. Nǐ wǎnshang zuò shénme?", "vi": "Tôi lái xe đi. Buổi tối bạn làm gì?"},
+    {"s": "B", "zh": "我晚上学习中文，十一点睡觉。", "py": "Wǒ wǎnshang xuéxí Zhōngwén, shíyī diǎn shuìjiào.", "vi": "Buổi tối tôi học tiếng Trung, mười một giờ đi ngủ."}
+   ],
+   "vocab": ["ji", "dian", "zaoshang", "zenme", "zuo_sit", "kaiche", "wanshang", "xuexi", "shuijiao"]
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+Word recordings from https://github.com/hugolpz/audio-cmn (64k/hsk), speaker Yue Tan (Shtooka project).
+License: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ - files are unmodified.
